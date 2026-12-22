@@ -1,0 +1,8 @@
+== mode: "XeFBMode" = "2560x1600, 1732 lines, 165.03 Hz
+captured: 2026-12-23 00:12:32
+0x70038 = 00000000
+0x70058 = f4000002
+0x78000 = 00000000
+0x78004 = 00000000
+0x60400 = 8a000106
+set 0 top 5 of 6 cursor 144 blocks sagv 35 us latency 3 54 70 102 147 147 | plane 8000c040 0000c040 00004007 00004007 00004007 00004007 80034112 00004007 | cursor 8000c008 00004007 00004007 00004007 00004007 00004007 80018010 00004007 | buf 076f0000 07ff0770 arb 00000000 status f4000002 | clkreq 00040000 (firmware 00040000) dcpr 0000a488 00000016 (firmware 00000016) vblank mask fff9ffff | dmc ssp 00000000 htp 00000000 prog0 c97b0650 dc_state_en 00000000 load -1 | qgv global 00000000 dclk 0 0 0 0 psf 00000000 request 000 reply 00000000 tries -1 | psr ctl 00100001 status 04000000 perf 0 dbg 04008000 sink v0 caps 00 tps3 0 sync 0 err -1 | panel on capable 1 count 0 err -1 down 0 ms up 0 ms aux 0 ms fixed 0 cr 0 eq 0 lanes 00 00 align 00 adjust 00 00 rev 00 refclk 0 (00000000, now 00000901) dc9 0 err 0 (wells 00000000 dc 00000000 cdclk 00000000 dbuf 00000000) | wells driver 0000fc0f (firmware 0000fc0f) bios 00005405 fuse 8e380000 dbuf c040c000 c040c000
