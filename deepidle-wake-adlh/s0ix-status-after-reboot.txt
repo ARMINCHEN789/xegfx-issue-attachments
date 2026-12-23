@@ -1,0 +1,71 @@
+== kext
+   84    0 0xffffff80061db000 0x30000    0x30000    com.labrouss.S0ixStandby (0.10.23) 05DD2548-D623-3D45-9425-E3F3560B6D23 <19 17 9 7 6 3 1>
+
+== S0ixStandby properties
+      "DSM enabled" = Yes
+      "DSM function filter" = "0xffffffff"
+      "EC wake" = "off (boot-arg -s0ixecwake): EC GPE 0x6e (EC0), enable at I/O 0x187d bit 6"
+      "Lid device" = "\_SB.PC00.LPCB.EC0.LID: _PRW none, PRW0 none"
+      "HPET comparator fix" = "on: HPET 0xfed00000 CONF 0x1 CNT 0x294c14d2; cleared 0 comparator(s) so far (timers 0x0)"
+      "LPIT status" = "ok"
+      "DSM AMD mask" = 0
+      "AC RTC wake block" = "off (boot-arg -s0ixacnortc)"
+      "CPU model" = 154
+      "Battery full state" = "on AC, not charging (4154/4154)"
+      "DSM Intel mask" = 127
+      "LPIT source" = "getACPITableData"
+      "SLP_S0 blocker report" = "Alder Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)"
+      "Residency counter address" = "0xfe00193c"
+      "DSM Microsoft mask" = 0
+      "EC GPE now" = "enabled"
+      "TPM CRB" = "TPM2 table: control area 0xfed40040, start method 7 (CRB); not touched (-s0ixtpmidle)"
+      "Power button" = "fixed feature (PM1 PWRBTN_EN arms the wake); FADT flags 0x0023c4e5 (LOW_POWER_S0_IDLE yes)"
+      "Live SLP_S0 blockers" = ("XHCI","HDA_PGD0","HDA_PGD3","LPSS","CSE","CNVI")
+      "Residency counter frequency" = 8197
+      "Wi-Fi driver" = "00:14.3 8086:51f0: IOPCIEDeviceWrapper/AirportItlwm"
+      "C-state meter" = Yes
+      "Residency counter at start" = 0
+      "Sleep count" = 0
+      "S0ixPlatforms" = {"cpu-ba"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Name"="Raptor Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-a6"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Comet Lake-U (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108},"cpu-9a"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Name"="Alder Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-8c"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Non-blocking IPs"=("ISH"),"Name"="Tiger Lake-LP","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-66"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Cannon Lake (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108},"cpu-a5"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Comet Lake-H/S (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108}}
+      "PKG_CST_CONFIG_CONTROL" = "0x74008008: limit C10, CFG lock on, pkg demotion off/undemote on"
+      "Power button device" = "\_SB.PWRB: _PRW none, PRW0 none"
+      "Sleep trace" = "off (boot-arg s0ixtrace=0xNN, see docs/SLEEP-TRACE.md)"
+      "D3 unbound devices" = No
+      "SOL PCI PM" = "no Intel serial (AMT SOL) function at 00:16.3"
+      "Total residency us" = 0
+
+== Last sleep (computed)
+(no C-state/TSC data yet: needs kext >= 0.1.4 and one sleep)
+Since boot:    0 sleeps, 0 dark wakes, 0.0 h asleep
+Live (awake, every 10 s; many IPs are normally on while awake):
+  XHCI,HDA_PGD0,HDA_PGD3,LPSS,CSE,CNVI
+Likely SLP_S0 blockers (IPs still powered at the halt):
+
+== GPU (-s0ixgpuprobe / -s0ixgpureset)
+  GPU = 00:02.0 8086:46a6, no reset (tested on Tiger Lake only; -s0ixgpureset enables it)
+  WhateverXe retained-GT hook (TGLS0SleepHookRouted): not reported
+
+== Display power (DMC / DC states)
+  Display DMC firmware = loaded: program 0xc93b0610, ssp base 0x00000000, htp 0x00000000
+  Display power now = DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00005405, CTL2 0x0000fc0f, SOUTH_CHICKEN1 0x00000901
+
+== Deep Idle
+      "IOPMDeepIdleSupported" = Yes
+
+== Battery
+  Battery full state = on AC, not charging (4154/4154)
+
+== S0ixStandby log (Recent log, kept by the kext; 0.5.3+)
+  1.125 LPIT residency counter at 0xfe00193c, 32-bit, 8197 Hz, now 0
+  1.125 HPET at 0xfed00000: CONF 0x1, CNT 0x294c1582, standing match mask 0x0, fix on
+  1.125 MSR 0xE2 0x74008008: limit C10, CFG lock on, pkg demotion off/undemote on
+  0.715 EC wake off (boot-arg -s0ixecwake): EC GPE 0x6e (EC0), enable at I/O 0x187d bit 6
+  1.129 started on PEPD (Intel 0x7f, Microsoft 0x0, AMD 0x0, dsm on)
+  11.130 GPU 00:02.0 8086:46a6, no reset (tested on Tiger Lake only; -s0ixgpureset enables it)
+  31.125 Wi-Fi driver 00:14.3 8086:51f0: IOPCIEDeviceWrapper/AirportItlwm
+
+== kernel log (this boot)
+  (none: run with sudo for dmesg)
+
+== Suggestions (hints from other machines, not a verdict; one change at a time)
+ 1. No sleep measured since boot: sleep for a few minutes (pmset sleepnow), wake, and run this again.
