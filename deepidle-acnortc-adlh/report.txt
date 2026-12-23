@@ -1,0 +1,39 @@
+GU603ZM (i7-12700H, iGPU 8086:46a6 ADL-H display 13) — Deep Idle 5.7 min AC test with -s0ixacnortc
+2026-12-24 03:05:20 +0800
+
+Setup:
+  XeGfx 0.2.2-beta.1 + S0ixStandby 0.10.23 (SSDT-DEEPIDLE.aml + kext)
+  boot-args tail: -nvoff -xegfxteste xegfxboot=1 -xefbsleep -s0ixacnortc
+  pmset -a hibernatemode 0 standby 0 powernap 0 tcpkeepalive 0
+  AC Power, battery 100% charged
+
+Timeline (pmset -g log):
+  02:59:35  Sleep  Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:100%) 345 secs
+  02:59:37  Wake Requests mDNSResponder maintenance deltaSecs=7199 (blocked/did not fire as dark wake)
+  03:05:19  MaintenanceWake assertion mDNSResponder (0s, at wake boundary)
+  03:05:20  Wake  Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:100%)
+  03:05:20  WakeTime: 1.102 sec
+  dark wakes: 0
+
+Result:
+  Sleep 5.7 min (TSC), clean single-cycle Sleep -> PWRB Full Wake
+  WindowServer PID 204 unchanged, zero new crash reports
+  XeGfx stage 7, Metal 4 / VRAM 18432 MB intact
+  AC RTC wake blocks = 1, PM1_EN during halt = 0x0120 (PWRBTN_EN on, RTC_EN off)
+  Last sleep type 7, IOPMSystemSleepType 7, DSM entry/exit Yes
+  Last wake source PWRBTN, GPE 0x4e, GPE 0x6e (EC)
+  GPU retained (status page / execlist), PME status at wake: none of 19 bus-0 functions
+
+Still not S0ix:
+  SLP_S0 residency 0.0% (0 us), S0i2.0 0.000s, S0i3.0 0.000s
+  PC10=0, PC2=99; CC7 (boot core)=99
+  Last SLP_S0 blockers at halt: HDA_PGD0, HDA_PGD3, CSE, CNVI
+  Display power wells still on at sleep: CTL1 0x00005405, CTL2 0x0000fc0f, DC_STATE_EN 0x0, DC5->DC6 +0
+  Display DMC firmware loaded (program 0xc93b0610)
+
+Conclusion:
+  -s0ixacnortc successfully blocked the RTC maintenance dark-wake path on AC; the
+  GetMTLTexture wake crash is specific to the multi-cycle RTC DarkWake -> Maintenance
+  Sleep -> Full Wake path, not to the Deep Idle display wake path itself.
+  Package stays at PC2/CC7 because display power wells are never cut at sleep (XeGfx
+  has no equivalent of WhateverXe's -wex-d13-sleep-wells), so SLP_S0 cannot assert.
