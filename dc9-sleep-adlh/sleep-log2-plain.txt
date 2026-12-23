@@ -1,0 +1,86 @@
+2026-12-24 01:22:38.666 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 1, flags 00000000 (usable 0)
+2026-12-24 01:22:38.666 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: power: setPowerState 1, 0 ms after will-change
+2026-12-24 01:22:38.714 Df kernel[0:415] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000004 (state 4)
+2026-12-24 01:22:38.717 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: power: down to state 1 after 51 ms, WindowServer had blanked the display (wsaa 00000004)
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: scanout flip: back to the GOP surface 00000000 for display sleep, live after 1 ms
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 0: FUSE_STATUS=8e380000 PWR_WELL_CTL1=00005405 PWR_WELL_CTL2=0000fc0f DC_STATE_EN=00000000 CDCLK_CTL=00380458 CDCLK_PLL_ENABLE=c000001d
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 6: DSSM=40000000 DBUF_CTL_S0=c040c000 DBUF_CTL_S1=c040c000 DPLL0_ENABLE=00000000 DPLL1_ENABLE=cc000000 DPCLKA_CFGCR0=01e07801
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 12: DPLL0_CFGCR0=018001d4 DPLL0_CFGCR1=00002644 PORT_COMP_DW0_A=80005f29 PHY_MISC_A=23000000 DDI_BUF_CTL_A=80000006 DDI_BUF_CTL_B=00000080
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 18: AUX_CH_CTL_A=2c20023f PP_STATUS=80000008 PP_CONTROL=00000067 PP_ON_DELAYS=00010001 PP_OFF_DELAYS=07d00001 BLC_PWM_CTL=80000000
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 24: BLC_PWM_FREQ=00004b00 BLC_PWM_DUTY=00001a2d TRANS_CLK_SEL_A=10000000 TRANS_DDI_FUNC_CTL_A=8a000106 DP_TP_CTL_A=80000300 DP_TP_STATUS_A=00700000
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 30: TRANS_HTOTAL_A=0a9f09ff TRANS_VTOTAL_A=06c3063f TRANS_CONF_A=c0000000 PIPE_SRCSZ_A=077f04af PLANE_CTL_1_A=94000008 PLANE_STRIDE_1_A=000000a0
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 36: PLANE_SURF_1_A=00000000 PLANE_BUF_1_A=076f0000 CUR_CTL_A=00000023 DE_PIPE_IMR_A=fff9ffff PSR_CTL_A=00100001 GUC_STATUS=8003f0ec
+2026-12-24 01:22:38.721 Df kernel[0:1a8] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 42: RC_CONTROL=00040000 RC_STATE=00000000
+2026-12-24 01:22:38.850 Df kernel[0:891] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 1, 183 ms after setPowerState
+2026-12-24 01:29:57.181 Df kernel[0:833] (XeGfxIntelFB) XeGfxIntelFB: boot guard: start 1 without WindowServer so far (off after 2)
+2026-12-24 01:29:57.698 Df kernel[0:904] (XeGfx) XeGfx: stage 4 boot framebuffer move: status 0, surf 0x0 -> 0x0, size 0xfa0000, pages 4000
+2026-12-24 01:29:57.703 Df kernel[0:904] (XeGfx) drmn0: [drm] xegfx: stolen allocator starts at 0xfa0000, after the boot framebuffer
+2026-12-24 01:29:57.704 Df kernel[0:904] (XeGfx) drmn0: [drm] xegfx: boot framebuffer GGTT 0x0+0xfa0000 kept: 0
+2026-12-24 01:29:57.854 Df kernel[0:976] (XeGfxAccel) NMXAccel: user-client carriers: 32 of 32 ready (each holds ~1019 clients before IOService::attach starts sleeping)
+2026-12-24 01:29:57.854 Df kernel[0:976] (XeGfxAccel) NMXAccel: user-client carriers: 32 of 32 ready (each holds ~1019 clients before IOService::attach starts sleeping)
+2026-12-24 01:31:01.270 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 01:31:01.270 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: sleep: allowed by -xefbsleep (3 power states, flag dropped)
+2026-12-24 01:31:01.270 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 01:31:01.270 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 01:31:01.271 Df kernel[0:252] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 2, flags 00008000 (usable 1)
+2026-12-24 01:31:01.271 Df kernel[0:864] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 2, 0 ms after setPowerState
+2026-12-24 01:31:01.278 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 01:31:01.284 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 01:31:01.325 Df kernel[0:904] (XeGfx) XeGfx: boot: nobody has opened the framebuffer in 60 s: still waiting
+2026-12-24 01:31:01.325 Df kernel[0:904] (XeGfxAccel) NMXAccel: boot framebuffer .Display_boot: 2560 x 1600 pitch 10240, 16384128 bytes at <private> (CPU copy target)
+2026-12-24 01:31:01.325 Df kernel[0:904] (XeGfxAccel) NMXAccel: boot framebuffer .Display_boot: 2560 x 1600 pitch 10240, 16384128 bytes at <private> (CPU copy target)
+2026-12-24 01:31:01.325 Df kernel[0:904] (XeGfx) XeGfx: boot: start 5757 ms, stages 7 at 5898 ms, display services 1 at 6010 ms, fb open at 66530 ms, armed 1 at 66530 ms
+2026-12-24 01:31:01.378 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 01:31:01.542 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 01:31:02.585 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000011 (state 1)
+2026-12-24 01:31:10.256 Df kernel[0:409] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 01:32:00.040 Df kernel[0:79] (XeGfxIntelFB) XeGfxIntelFB: boot guard cleared: still up 120 s after start
+2026-12-24 01:22:38 +0800 Assertions          	PID 163(bluetoothd) Summary PreventUserIdleSystemSleep "com.apple.BTStack" 00:00:03  id:0x0x1000082ab [System: PrevIdle PrevDisp DeclUser kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 226(coreaudiod) Summary PreventUserIdleSystemSleep "com.apple.audio.IOAudioHDAEngine:0.context.preventuseridlesleep" 00:01:09  id:0x0x1000080cc [System: PrevIdle PrevDisp DeclUser kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 226(coreaudiod) Summary PreventUserIdleSystemSleep "com.apple.audio.com.itlmt7925.rogaudio.speakers.context.preventuseridlesleep" 00:01:10  id:0x0x100008208 [System: PrevIdle PrevDisp DeclUser kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 1415(zyfun) Summary NoIdleSleepAssertion "Playing audio" 00:04:50  id:0x0x10000822b [System: PrevIdle PrevDisp DeclUser kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 1415(zyfun) Summary NoDisplaySleepAssertion "Video Wake Lock" 00:04:52  id:0x0x50000821a [System: PrevIdle PrevDisp DeclUser kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 0(kernel_task) Released Idle Sleep Preventer "IODisplayWrangler"  id:0x0x0 [System: PrevIdle PrevDisp DeclUser kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:00  id:0x0xd000082ad [System: PrevIdle PrevDisp DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 111(powerd) Created InternalPreventDisplaySleep "com.apple.powermanagement.delayDisplayOff" 00:00:00  id:0x0x10000082ae [System: PrevIdle PrevDisp DeclUser SRPrevSleep IntPrevDisp kCPU kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 1415(zyfun) Released NoDisplaySleepAssertion "Video Wake Lock" 00:04:52  id:0x0x50000821a [System: PrevIdle DeclUser SRPrevSleep IntPrevDisp kCPU kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 226(coreaudiod) TurnedOff PreventUserIdleSystemSleep "com.apple.audio.IOAudioHDAEngine:0.context.preventuseridlesleep" 00:01:09  id:0x0x1000080cc [System: PrevIdle DeclUser SRPrevSleep IntPrevDisp kCPU kDisp]          
+2026-12-24 01:22:38 +0800 Assertions          	PID 226(coreaudiod) TurnedOff PreventUserIdleSystemSleep "com.apple.audio.com.itlmt7925.rogaudio.speakers.context.preventuseridlesleep" 00:01:10  id:0x0x100008208 [System: PrevIdle DeclUser SRPrevSleep IntPrevDisp kCPU kDisp]          
+2026-12-24 01:22:53 +0800 Assertions          	PID 111(powerd) TimedOut InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:15  id:0x0xd000082ad [System: PrevIdle DeclUser SRPrevSleep IntPrevDisp kCPU kDisp]          
+2026-12-24 01:22:53 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=active Using AC (Charge:100%)           
+2026-12-24 01:22:55 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-24 03:22:53 info="upkeep wake"] [process=dasd request=SleepService deltaSecs=14405 wakeAt=2026-12-24 05:23:00 info="com.apple.dasd:0:com.apple.apsd.apprefresh"] [process=dasd request=TimerPlugin deltaSecs=1798 wakeAt=2026-12-24 01:52:53 info="com.apple.dasd:501:com.apple.photoanalysisd.internal"] [process=powerd request=CSPNEvaluation deltaSecs=7243 wakeAt=2026-12-24 03:23:38] [*process=powerd request=UserWake deltaSecs=167 wakeAt=2026-12-24 01:25:42 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 01:22:55 +0800 PM Client Acks      	Delays to Sleep notifications: [com.apple.bluetooth.sleep is slow(544 ms)] [com.apple.apsd is slow(1510 ms)]           
+2026-12-24 01:29:55 +0800 Failure             	Failure during sleep: 0x0000001F : EFI/Bootrom Failure after last point of entry to sleep	          
+2026-12-24 01:29:56 +0800 Start               	powerd process is started                                                  	          
+2026-12-24 01:30:56 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "Assertion to change proximity monitoring state" 00:00:00  id:0x0xd00008062 [System: SRPrevSleep kCPU]          
+2026-12-24 01:30:56 +0800 Assertions          	PID 0(kernel_task) Released Kernel Assertion "CPU"  id:0x0x0 [System: SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context90.preventuseridledisplaysleep" 00:01:06  id:0x0x500008012 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context90.preventuseridlesleep" 00:01:06  id:0x0x100008011 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context94.preventuseridledisplaysleep" 00:01:06  id:0x0x50000801a [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context94.preventuseridlesleep" 00:01:06  id:0x0x100008019 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context100.preventuseridledisplaysleep" 00:01:06  id:0x0x500008026 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context100.preventuseridlesleep" 00:01:06  id:0x0x100008025 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context103.preventuseridledisplaysleep" 00:01:06  id:0x0x50000802c [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context103.preventuseridlesleep" 00:01:06  id:0x0x10000802b [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context106.preventuseridledisplaysleep" 00:01:06  id:0x0x500008032 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context106.preventuseridlesleep" 00:01:06  id:0x0x100008031 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context119.preventuseridledisplaysleep" 00:01:05  id:0x0x500008041 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context119.preventuseridlesleep" 00:01:05  id:0x0x100008040 [System: PrevIdle SRPrevSleep kCPU]          
+2026-12-24 01:31:04 +0800 Assertions          	PID 204(WindowServer) Created UserIsActive "com.apple.iohideventsystem.queue.tickle.nxevent service:IOHIDSystem pid:719 process:Dock" 00:00:00  id:0x0x90000808b [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:06 +0800 Assertions          	PID 777(cloudd) Created SystemIsActive "NSURLSessionTask 75D8C729-6795-47CB-BB9D-7DC449797758" 00:00:00  id:0x0xc000080ef [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:06 +0800 Assertions          	PID 777(cloudd) Created SystemIsActive "NSURLSessionTask 3D72532D-F668-4E3A-822D-0B121C9BD431" 00:00:00  id:0x0xc000080f0 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:07 +0800 Assertions          	PID 163(bluetoothd) Created UserIsActive "Bluetooth LE HID Activity" 00:00:00  id:0x0x900008123 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:09 +0800 Assertions          	PID 777(cloudd) Released SystemIsActive "NSURLSessionTask 75D8C729-6795-47CB-BB9D-7DC449797758" 00:00:03  id:0x0xc000080ef [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:09 +0800 Assertions          	PID 777(cloudd) Released SystemIsActive "NSURLSessionTask 3D72532D-F668-4E3A-822D-0B121C9BD431" 00:00:03  id:0x0xc000080f0 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:10 +0800 Assertions          	PID 777(cloudd) Created SystemIsActive "NSURLSessionTask 811F9A4B-A603-4D0C-8A10-DBB1EDBCAAD5" 00:00:00  id:0x0xc00008148 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:10 +0800 Assertions          	PID 777(cloudd) Created SystemIsActive "NSURLSessionTask 0B19B811-9200-4983-ABB9-AF3EF6AA1229" 00:00:00  id:0x0xc00008149 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:10 +0800 Assertions          	PID 310(cloudd) Created SystemIsActive "NSURLSessionTask 0CB72A39-0F57-4338-B63C-99921763460F" 00:00:00  id:0x0xc0000814e [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:11 +0800 Assertions          	PID 949(nfcd) Created SystemIsActive "nfcd[Load Stack]" 00:00:00  id:0x0xc0000815f [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:11 +0800 Assertions          	PID 949(nfcd) Released SystemIsActive "nfcd[Load Stack]" 00:00:00  id:0x0xc0000815f [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:13 +0800 Assertions          	PID 777(cloudd) Released SystemIsActive "NSURLSessionTask 0B19B811-9200-4983-ABB9-AF3EF6AA1229" 00:00:03  id:0x0xc00008149 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:13 +0800 Assertions          	PID 777(cloudd) Released SystemIsActive "NSURLSessionTask 811F9A4B-A603-4D0C-8A10-DBB1EDBCAAD5" 00:00:03  id:0x0xc00008148 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:13 +0800 Assertions          	PID 310(cloudd) Released SystemIsActive "NSURLSessionTask 0CB72A39-0F57-4338-B63C-99921763460F" 00:00:03  id:0x0xc0000814e [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:16 +0800 Assertions          	Summary- [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp] Using AC(Charge: 100)          
+2026-12-24 01:31:19 +0800 Assertions          	PID 210(loginwindow) Created UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x9000081be [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:19 +0800 Assertions          	PID 210(loginwindow) Released UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x9000081be [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 01:31:26 +0800 Assertions          	PID 111(powerd) TimedOut InternalPreventSleep "Assertion to change proximity monitoring state" 00:00:30  id:0x0xd00008062 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
