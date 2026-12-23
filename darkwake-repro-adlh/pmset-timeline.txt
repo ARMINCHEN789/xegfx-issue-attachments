@@ -1,0 +1,20 @@
+2026-12-24 01:22:55 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-24 03:22:53 info="upkeep wake"] [process=dasd request=SleepService deltaSecs=14405 wakeAt=2026-12-24 05:23:00 info="com.apple.dasd:0:com.apple.apsd.apprefresh"] [process=dasd request=TimerPlugin deltaSecs=1798 wakeAt=2026-12-24 01:52:53 info="com.apple.dasd:501:com.apple.photoanalysisd.internal"] [process=powerd request=CSPNEvaluation deltaSecs=7243 wakeAt=2026-12-24 03:23:38] [*process=powerd request=UserWake deltaSecs=167 wakeAt=2026-12-24 01:25:42 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 03:22:00 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:100%) 123 secs  
+2026-12-24 03:22:01 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-24 05:22:00 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7242 wakeAt=2026-12-24 05:22:43] [*process=powerd request=UserWake deltaSecs=120 wakeAt=2026-12-24 03:24:02 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 03:22:01 +0800 PM Client Acks      	Delays to Sleep notifications: [com.apple.bluetooth.sleep is slow(545 ms)] [com.apple.apsd is slow(1505 ms)]           
+2026-12-24 03:24:03 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:100%) 45 secs   
+2026-12-24 03:24:03 +0800 HibernateStats      	hibmode=0 standbydelaylow=10800 standbydelayhigh=86400                     	          6         	
+2026-12-24 03:24:03 +0800 WakeTime            	WakeTime: 1.099 sec                                                        	          
+2026-12-24 03:24:03 +0800 Kernel Client Acks  	Delays to Sleep notifications: [IONVMeController driver is slow(msg: SetState to 0)(303 ms)] 
+2026-12-24 03:24:03 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1004 ms)]           
+2026-12-24 03:24:48 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:100%)           
+2026-12-24 03:24:49 +0800 Wake Requests       	[process=powerd request=CSPNEvaluation deltaSecs=7074 wakeAt=2026-12-24 05:22:43] [*process=powerd request=UserWake deltaSecs=252 wakeAt=2026-12-24 03:29:02 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 03:24:49 +0800 PM Client Acks      	Delays to Sleep notifications: [com.apple.bluetooth.sleep is slow(506 ms)] [com.apple.apsd is slow(1494 ms)]           
+2026-12-24 03:29:03 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to RTC/HID Activity Using AC (Charge:100%)           
+2026-12-24 03:29:03 +0800 HibernateStats      	hibmode=0 standbydelaylow=10800 standbydelayhigh=86400                     	          7         	
+2026-12-24 03:29:03 +0800 WakeTime            	WakeTime: 1.103 sec                                                        	          
+2026-12-24 03:29:03 +0800 Kernel Client Acks  	Delays to Sleep notifications: [IONVMeController driver is slow(msg: SetState to 0)(303 ms)] 
+2026-12-24 03:29:03 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1004 ms)] [AppleSDXCSlot driver is slow(msg: SetState to 2)(1003 ms)]           
+2026-12-24 03:35:02 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-24 03:35:02 +0800 Start               	powerd process is started                                                  	          
+Total Sleep/Wakes since boot at 2026-12-24 03:35:02 +0800 :0

@@ -1,0 +1,40 @@
+GU603ZM (i7-12700H, iGPU 8086:46a6 ADL-H display 13)
+Deep Idle DarkWake reproduction — FAILED (same GPU-loss path as 02:25 run)
+2026-12-24 03:22–03:35 +0800
+
+Setup:
+  XeGfx 0.2.2-beta.1 + S0ixStandby 0.10.23
+  boot-args tail: -nvoff -xegfxteste xegfxboot=1 -xefbsleep  (-s0ixacnortc REMOVED)
+  pmset -a hibernatemode 0 standby 0 powernap 0 tcpkeepalive 0
+  AC Power, battery 100% charged
+  No manual relative wake; RTC alarm came from powerd GaugingMitigationActions (120 s)
+
+Timeline (pmset -g log):
+  03:21:43  Display is turned off
+  03:22:00  Sleep  Entering Sleep state due to 'Software Sleep pid=209' ... Using AC (Charge:100%) 123 secs
+  03:22:01  Wake Requests  [*process=powerd request=UserWake deltaSecs=120 wakeAt=03:24:02
+                            info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]
+  03:24:03  DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:100%) 45 secs
+            WakeTime: 1.099 sec
+  03:24:48  Sleep  Entering Sleep state due to 'Maintenance Sleep'
+  03:24:49  Wake Requests  [*process=powerd request=UserWake deltaSecs=252 wakeAt=03:29:02
+                            info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]
+  03:29:02  Notification Display is turned on
+  03:29:03  Wake  Wake from Deep Idle [CDNVA] : due to RTC/HID Activity Using AC (Charge:100%)
+            WakeTime: 1.103 sec
+  03:29:10  WindowServer SIGABRT (pid 204)
+  03:31:21 / 03:32:00  userspace_watchdog_timeout.spin
+  03:35:01  Kernel panic: userspace watchdog timeout
+  03:35:02  SMC shutdown cause: 5 (Software initiated shutdown) -> auto reboot
+
+WindowServer crash (WindowServer-2026-12-24-032910.ips):
+  exception: EXC_CRASH / SIGABRT
+  termination: {"flags":518,"code":4,"namespace":"COREANIMATION",
+                "details":["spec=PBGRAXb_BvcmXh","pipeline: Vulkan is not up in this process"]}
+
+Conclusion:
+  Removing -s0ixacnortc reproduced the exact RTC Maintenance DarkWake (45 s) ->
+  Maintenance Sleep -> Full Wake path, with screen not powering down / staying black
+  and the same userspace watchdog panic. "pipeline: Vulkan is not up in this process"
+  independently corroborates that the GPU/Vulkan backend had already died before
+  CoreDisplay tried to submit display work.
