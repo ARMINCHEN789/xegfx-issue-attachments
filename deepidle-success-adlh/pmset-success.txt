@@ -1,0 +1,35 @@
+2026-12-24 02:43:01 +0800 Assertions          	PID 210(loginwindow) Created UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x90000825d [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:01 +0800 Assertions          	PID 210(loginwindow) Released UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x90000825d [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:16 +0800 Assertions          	PID 284(cloudd) Created SystemIsActive "NSURLSessionTask 6671DFFD-D64F-4173-9D7B-BD905C8F0187" 00:00:00  id:0x0xc00008261 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:16 +0800 Assertions          	PID 284(cloudd) Created SystemIsActive "NSURLSessionTask 78370316-41C9-4C13-8486-FC5BD2ED6B77" 00:00:00  id:0x0xc00008263 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:19 +0800 Assertions          	PID 284(cloudd) Released SystemIsActive "NSURLSessionTask 6671DFFD-D64F-4173-9D7B-BD905C8F0187" 00:00:03  id:0x0xc00008261 [System: PrevIdle DeclUser SysAct SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:20 +0800 Assertions          	PID 284(cloudd) Released SystemIsActive "NSURLSessionTask 78370316-41C9-4C13-8486-FC5BD2ED6B77" 00:00:03  id:0x0xc00008263 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:20 +0800 Assertions          	PID 111(powerd) Released InternalPreventSleep "PM configd - Wait for Device enumeration" 00:00:21  id:0x0xd0000823d [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:43 +0800 Assertions          	PID 111(powerd) TimedOut InternalPreventSleep "com.apple.powermanagement.acwakelinger" 00:00:45  id:0x0xd0000823e [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:43 +0800 Assertions          	Summary- [System: PrevIdle DeclUser kDisp] Using AC(Charge: 100)          
+2026-12-24 02:43:52 +0800 Notification        	Display is turned off                                                      	          
+2026-12-24 02:43:52 +0800 Assertions          	PID 226(coreaudiod) Summary PreventUserIdleSystemSleep "com.apple.audio.IOAudioHDAEngine:0.context.preventuseridlesleep" 00:00:53  id:0x0x100008185 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 02:43:52 +0800 Assertions          	PID 111(powerd) Summary ExternalMedia "com.apple.powermanagement.externalmediamounted" 00:07:34  id:0x0x800008036 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 02:43:52 +0800 Assertions          	PID 204(WindowServer) Summary UserIsActive "com.apple.iohideventsystem.queue.tickle serviceID:10000054e service:AppleMultitouchDevice product:Magic Trackpad 2 eventType:11" 00:00:00  id:0x0x9000080ba [System: PrevIdle DeclUser kDisp]          
+2026-12-24 02:43:52 +0800 Assertions          	Kernel Idle sleep preventers: -None-          
+2026-12-24 02:43:52 +0800 Assertions          	PID 0(kernel_task) Released Idle Sleep Preventer "IODisplayWrangler"  id:0x0x0 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 02:43:52 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:00  id:0x0xd00008267 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:43:52 +0800 Assertions          	PID 226(coreaudiod) TurnedOff PreventUserIdleSystemSleep "com.apple.audio.IOAudioHDAEngine:0.context.preventuseridlesleep" 00:00:53  id:0x0x100008185 [System: DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-24 02:44:07 +0800 Assertions          	PID 111(powerd) TimedOut InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:15  id:0x0xd00008267 [System: DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:44:07 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=210':TCPKeepAlive=disabled Using AC (Charge:100%) 38 secs   
+2026-12-24 02:44:08 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7199 wakeAt=2026-12-24 04:44:07 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7244 wakeAt=2026-12-24 04:44:52] [*process=powerd request=UserWake deltaSecs=126 wakeAt=2026-12-24 02:46:15 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 02:44:08 +0800 PM Client Acks      	Delays to Sleep notifications: [com.apple.bluetooth.sleep is slow(511 ms)] [com.apple.apsd is slow(1010 ms)]           
+2026-12-24 02:44:44 +0800 Assertions          	PID 241(mDNSResponder) Created MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008274 [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-24 02:44:44 +0800 Assertions          	PID 241(mDNSResponder) Released MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008274 [System: PrevIdle DeclUser BGTask kDisp]          
+2026-12-24 02:44:44 +0800 Assertions          	Kernel Idle sleep preventers: IODisplayWrangler          
+2026-12-24 02:44:44 +0800 Notification        	Display is turned on                                                       	          
+2026-12-24 02:44:45 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:100%)           
+2026-12-24 02:44:45 +0800 HibernateStats      	hibmode=0 standbydelaylow=10800 standbydelayhigh=86400                     	          4         	
+2026-12-24 02:44:45 +0800 WakeTime            	WakeTime: 1.111 sec                                                        	          
+2026-12-24 02:44:45 +0800 Kernel Client Acks  	
+2026-12-24 02:44:45 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1003 ms)]           
+2026-12-24 02:44:45 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "com.apple.powermanagement.acwakelinger" 00:00:00  id:0x0xd00008277 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 02:44:46 +0800 Assertions          	Summary- [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp] Using AC(Charge: 100)          
+2026-12-24 02:44:46 +0800 Assertions          	PID 210(loginwindow) Created UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x900008284 [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-24 02:44:46 +0800 Assertions          	PID 210(loginwindow) Released UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x900008284 [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-24 02:45:29 +0800 : Showing all currently held IOKit power assertions
