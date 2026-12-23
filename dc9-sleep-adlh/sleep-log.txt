@@ -1,0 +1,181 @@
+2026-12-24 00:33:25.942 Df kernel[0:410] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000002 (state 2)
+2026-12-24 00:34:08.822 Df kernel[0:84e] (XeGfxIntelFB) XeGfxIntelFB: boot guard: start 1 without WindowServer so far (off after 2)
+2026-12-24 00:34:09.338 Df kernel[0:949] (XeGfx) XeGfx: stage 4 boot framebuffer move: status 0, surf 0x0 -> 0x0, size 0xfa0000, pages 4000
+2026-12-24 00:34:09.344 Df kernel[0:949] (XeGfx) drmn0: [drm] xegfx: stolen allocator starts at 0xfa0000, after the boot framebuffer
+2026-12-24 00:34:09.344 Df kernel[0:949] (XeGfx) drmn0: [drm] xegfx: boot framebuffer GGTT 0x0+0xfa0000 kept: 0
+2026-12-24 00:34:09.489 Df kernel[0:9af] (XeGfxAccel) NMXAccel: user-client carriers: 32 of 32 ready (each holds ~1019 clients before IOService::attach starts sleeping)
+2026-12-24 00:34:09.489 Df kernel[0:9af] (XeGfxAccel) NMXAccel: user-client carriers: 32 of 32 ready (each holds ~1019 clients before IOService::attach starts sleeping)
+2026-12-24 00:35:12.486 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 00:35:12.486 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: sleep: allowed by -xefbsleep (3 power states, flag dropped)
+2026-12-24 00:35:12.486 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 00:35:12.486 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:35:12.487 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 2, flags 00008000 (usable 1)
+2026-12-24 00:35:12.487 Df kernel[0:861] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 2, 0 ms after setPowerState
+2026-12-24 00:35:12.495 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:35:12.501 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 00:35:12.546 Df kernel[0:949] (XeGfxAccel) NMXAccel: boot framebuffer .Display_boot: 2560 x 1600 pitch 10240, 16384128 bytes at <private> (CPU copy target)
+2026-12-24 00:35:12.546 Df kernel[0:949] (XeGfxAccel) NMXAccel: boot framebuffer .Display_boot: 2560 x 1600 pitch 10240, 16384128 bytes at <private> (CPU copy target)
+2026-12-24 00:35:12.546 Df kernel[0:949] (XeGfx) XeGfx: boot: start 5555 ms, stages 7 at 5700 ms, display services 1 at 5811 ms, fb open at 66419 ms, armed 1 at 66419 ms
+2026-12-24 00:35:12.600 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 00:35:12.763 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:35:13.496 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000011 (state 1)
+2026-12-24 00:35:17.708 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:36:11.171 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: boot guard cleared: still up 120 s after start
+2026-12-24 00:37:36.984 Df kernel[0:249] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 1, flags 00000000 (usable 0)
+2026-12-24 00:37:36.985 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: power: setPowerState 1, 0 ms after will-change
+2026-12-24 00:37:37.050 Df kernel[0:412] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000004 (state 4)
+2026-12-24 00:37:37.055 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: power: down to state 1 after 70 ms, WindowServer had blanked the display (wsaa 00000004)
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: scanout flip: back to the GOP surface 00000000 for display sleep, live after 4 ms
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 0: FUSE_STATUS=8e380000 PWR_WELL_CTL1=00005405 PWR_WELL_CTL2=0000fc0f DC_STATE_EN=00000000 CDCLK_CTL=00380458 CDCLK_PLL_ENABLE=c000001d
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 6: DSSM=40000000 DBUF_CTL_S0=c040c000 DBUF_CTL_S1=c040c000 DPLL0_ENABLE=00000000 DPLL1_ENABLE=cc000000 DPCLKA_CFGCR0=01e07801
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 12: DPLL0_CFGCR0=018001d4 DPLL0_CFGCR1=00002644 PORT_COMP_DW0_A=80005f29 PHY_MISC_A=23000000 DDI_BUF_CTL_A=80000006 DDI_BUF_CTL_B=00000080
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 18: AUX_CH_CTL_A=2c20023f PP_STATUS=80000008 PP_CONTROL=00000067 PP_ON_DELAYS=00010001 PP_OFF_DELAYS=07d00001 BLC_PWM_CTL=80000000
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 24: BLC_PWM_FREQ=00004b00 BLC_PWM_DUTY=00001a2d TRANS_CLK_SEL_A=10000000 TRANS_DDI_FUNC_CTL_A=8a000106 DP_TP_CTL_A=80000300 DP_TP_STATUS_A=00700000
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 30: TRANS_HTOTAL_A=0a9f09ff TRANS_VTOTAL_A=06c3063f TRANS_CONF_A=c0000000 PIPE_SRCSZ_A=077f04af PLANE_CTL_1_A=94000008 PLANE_STRIDE_1_A=000000a0
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 36: PLANE_SURF_1_A=00000000 PLANE_BUF_1_A=076f0000 CUR_CTL_A=00000023 DE_PIPE_IMR_A=fff9ffff PSR_CTL_A=00100001 GUC_STATUS=8003f0ec
+2026-12-24 00:37:37.062 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 42: RC_CONTROL=00040000 RC_STATE=00000000
+2026-12-24 00:37:37.140 Df kernel[0:861] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 1, 155 ms after setPowerState
+2026-12-24 00:37:37.479 Df kernel[0:24a] (XeGfxIntelFB) XeGfxIntelFB: panel: off in 416 ms (pp 00000067 ddi 80000006 func 8a000106 pll1 cc000000, dpcd bw 1e lanes 04 rate 07 set 00 00 00 00)
+2026-12-24 00:40:32.162 Df kernel[0:837] (XeGfx) XeGfx: boot: the last native start was never confirmed (count 0x1): declining
+2026-12-24 00:40:32.163 Df kernel[0:837] (XeGfxIntelFB) XeGfxIntelFB: boot guard: start 1 without WindowServer so far (off after 2)
+2026-12-24 00:41:35.772 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 00:41:35.772 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: sleep: allowed by -xefbsleep (3 power states, flag dropped)
+2026-12-24 00:41:35.773 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 00:41:35.773 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:41:35.773 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 2, flags 00008000 (usable 1)
+2026-12-24 00:41:35.773 Df kernel[0:86e] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 2, 0 ms after setPowerState
+2026-12-24 00:41:35.781 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:41:35.962 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:41:53.727 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:42:24.141 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 1, flags 00000000 (usable 0)
+2026-12-24 00:42:24.141 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: power: setPowerState 1, 0 ms after will-change
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: power: down to state 1 after 2002 ms, WindowServer did not blank it in time (wsaa 00000000)
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 0: FUSE_STATUS=8e380000 PWR_WELL_CTL1=00005405 PWR_WELL_CTL2=0000fc0f DC_STATE_EN=00000000 CDCLK_CTL=00380458 CDCLK_PLL_ENABLE=c000001d
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 6: DSSM=40000000 DBUF_CTL_S0=c040c000 DBUF_CTL_S1=c040c000 DPLL0_ENABLE=00000000 DPLL1_ENABLE=cc000000 DPCLKA_CFGCR0=01e07801
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 12: DPLL0_CFGCR0=018001d4 DPLL0_CFGCR1=00002644 PORT_COMP_DW0_A=80005f29 PHY_MISC_A=23000000 DDI_BUF_CTL_A=80000006 DDI_BUF_CTL_B=00000080
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 18: AUX_CH_CTL_A=2c20023f PP_STATUS=80000008 PP_CONTROL=00000067 PP_ON_DELAYS=00010001 PP_OFF_DELAYS=07d00001 BLC_PWM_CTL=80000000
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 24: BLC_PWM_FREQ=00004b00 BLC_PWM_DUTY=00001a2d TRANS_CLK_SEL_A=10000000 TRANS_DDI_FUNC_CTL_A=8a000106 DP_TP_CTL_A=80000300 DP_TP_STATUS_A=00700000
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 30: TRANS_HTOTAL_A=0a9f09ff TRANS_VTOTAL_A=06c3063f TRANS_CONF_A=c0000000 PIPE_SRCSZ_A=077f04af PLANE_CTL_1_A=94000008 PLANE_STRIDE_1_A=000000a0
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 36: PLANE_SURF_1_A=00000000 PLANE_BUF_1_A=076f0000 CUR_CTL_A=00000000 DE_PIPE_IMR_A=fff9fffe PSR_CTL_A=00100001 GUC_STATUS=00000000
+2026-12-24 00:42:26.144 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 42: RC_CONTROL=00000000 RC_STATE=00000000
+2026-12-24 00:42:26.144 Df kernel[0:86e] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 1, 2002 ms after setPowerState
+2026-12-24 00:42:34.577 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: boot guard cleared: still up 120 s after start
+2026-12-24 00:43:00.810 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 2, flags 00008000 (usable 1)
+2026-12-24 00:43:00.810 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 0: FUSE_STATUS=8e380000 PWR_WELL_CTL1=00005405 PWR_WELL_CTL2=0000fc0f DC_STATE_EN=00000000 CDCLK_CTL=00380458 CDCLK_PLL_ENABLE=c000001d
+2026-12-24 00:43:00.810 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 6: DSSM=40000000 DBUF_CTL_S0=c040c000 DBUF_CTL_S1=c040c000 DPLL0_ENABLE=00000000 DPLL1_ENABLE=cc000000 DPCLKA_CFGCR0=01e07801
+2026-12-24 00:43:00.810 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 12: DPLL0_CFGCR0=018001d4 DPLL0_CFGCR1=00002644 PORT_COMP_DW0_A=80005f28 PHY_MISC_A=23000000 DDI_BUF_CTL_A=80000006 DDI_BUF_CTL_B=00000080
+2026-12-24 00:43:00.810 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 18: AUX_CH_CTL_A=2c20023f PP_STATUS=80000008 PP_CONTROL=00000067 PP_ON_DELAYS=00010001 PP_OFF_DELAYS=07d00001 BLC_PWM_CTL=80000000
+2026-12-24 00:43:00.810 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 24: BLC_PWM_FREQ=00004b00 BLC_PWM_DUTY=00001a2d TRANS_CLK_SEL_A=10000000 TRANS_DDI_FUNC_CTL_A=8a000106 DP_TP_CTL_A=80000300 DP_TP_STATUS_A=00700000
+2026-12-24 00:43:00.811 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 30: TRANS_HTOTAL_A=0a9f09ff TRANS_VTOTAL_A=06c3063f TRANS_CONF_A=c0000000 PIPE_SRCSZ_A=077f04af PLANE_CTL_1_A=94000008 PLANE_STRIDE_1_A=000000a0
+2026-12-24 00:43:00.811 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 36: PLANE_SURF_1_A=00000000 PLANE_BUF_1_A=076f0000 CUR_CTL_A=00000000 DE_PIPE_IMR_A=fff9fffe PSR_CTL_A=00100001 GUC_STATUS=00000000
+2026-12-24 00:43:00.811 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 1) 42: RC_CONTROL=00000000 RC_STATE=00000000
+2026-12-24 00:43:00.811 Df kernel[0:256] (XeGfxIntelFB) XeGfxIntelFB: sleep: up from state 1, slept 0 ms since the way down
+2026-12-24 00:43:00.811 Df kernel[0:86e] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 2, 36669 ms after setPowerState
+2026-12-24 00:54:53.264 Df kernel[0:413] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context297.preventuseridledisplaysleep" 00:24:51  id:0x0x50000829b [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context297.preventuseridlesleep" 00:24:51  id:0x0x10000829a [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context298.preventuseridledisplaysleep" 00:24:51  id:0x0x50000829d [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context298.preventuseridlesleep" 00:24:51  id:0x0x10000829c [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context299.preventuseridledisplaysleep" 00:24:51  id:0x0x50000829f [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context299.preventuseridlesleep" 00:24:51  id:0x0x10000829e [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context300.preventuseridledisplaysleep" 00:24:51  id:0x0x5000082a1 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context300.preventuseridlesleep" 00:24:51  id:0x0x1000082a0 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context301.preventuseridledisplaysleep" 00:24:51  id:0x0x5000082a3 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context301.preventuseridlesleep" 00:24:51  id:0x0x1000082a2 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context302.preventuseridledisplaysleep" 00:24:51  id:0x0x5000082a5 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context302.preventuseridlesleep" 00:24:51  id:0x0x1000082a4 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context303.preventuseridledisplaysleep" 00:24:51  id:0x0x5000082a7 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context303.preventuseridlesleep" 00:24:51  id:0x0x1000082a6 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context304.preventuseridledisplaysleep" 00:24:51  id:0x0x5000082a9 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:24 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context304.preventuseridlesleep" 00:24:51  id:0x0x1000082a8 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context171.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080a1 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context171.preventuseridlesleep" 00:32:13  id:0x0x1000080a0 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context172.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080a3 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context172.preventuseridlesleep" 00:32:13  id:0x0x1000080a2 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context173.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080a5 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context173.preventuseridlesleep" 00:32:13  id:0x0x1000080a4 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context174.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080a7 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context174.preventuseridlesleep" 00:32:13  id:0x0x1000080a6 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context175.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080a9 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context175.preventuseridlesleep" 00:32:13  id:0x0x1000080a8 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context176.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080ab [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context176.preventuseridlesleep" 00:32:13  id:0x0x1000080aa [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context177.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080ad [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context177.preventuseridlesleep" 00:32:13  id:0x0x1000080ac [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context178.preventuseridledisplaysleep" 00:32:13  id:0x0x5000080af [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context178.preventuseridlesleep" 00:32:13  id:0x0x1000080ae [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context252.preventuseridledisplaysleep" 00:31:08  id:0x0x500008209 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context252.preventuseridlesleep" 00:31:08  id:0x0x100008208 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context253.preventuseridledisplaysleep" 00:31:08  id:0x0x50000820b [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context253.preventuseridlesleep" 00:31:08  id:0x0x10000820a [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context254.preventuseridledisplaysleep" 00:31:08  id:0x0x50000820d [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context254.preventuseridlesleep" 00:31:08  id:0x0x10000820c [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context255.preventuseridledisplaysleep" 00:31:08  id:0x0x50000820f [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context255.preventuseridlesleep" 00:31:08  id:0x0x10000820e [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context256.preventuseridledisplaysleep" 00:31:08  id:0x0x500008211 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context256.preventuseridlesleep" 00:31:08  id:0x0x100008210 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context257.preventuseridledisplaysleep" 00:31:08  id:0x0x500008213 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context257.preventuseridlesleep" 00:31:08  id:0x0x100008212 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context258.preventuseridledisplaysleep" 00:31:08  id:0x0x500008215 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context258.preventuseridlesleep" 00:31:08  id:0x0x100008214 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context259.preventuseridledisplaysleep" 00:31:08  id:0x0x500008217 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context259.preventuseridlesleep" 00:31:08  id:0x0x100008216 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context153.preventuseridledisplaysleep" 00:32:14  id:0x0x500008081 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context153.preventuseridlesleep" 00:32:14  id:0x0x100008080 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context155.preventuseridledisplaysleep" 00:32:14  id:0x0x500008083 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context155.preventuseridlesleep" 00:32:14  id:0x0x100008082 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context156.preventuseridledisplaysleep" 00:32:14  id:0x0x500008085 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context156.preventuseridlesleep" 00:32:14  id:0x0x100008084 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context158.preventuseridledisplaysleep" 00:32:14  id:0x0x500008089 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context158.preventuseridlesleep" 00:32:14  id:0x0x100008088 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context160.preventuseridledisplaysleep" 00:32:14  id:0x0x50000808d [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context160.preventuseridlesleep" 00:32:14  id:0x0x10000808c [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context162.preventuseridledisplaysleep" 00:32:14  id:0x0x500008091 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context162.preventuseridlesleep" 00:32:14  id:0x0x100008090 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context164.preventuseridledisplaysleep" 00:32:14  id:0x0x500008095 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context164.preventuseridlesleep" 00:32:14  id:0x0x100008094 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context166.preventuseridledisplaysleep" 00:32:14  id:0x0x500008099 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context166.preventuseridlesleep" 00:32:14  id:0x0x100008098 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context225.preventuseridledisplaysleep" 00:32:08  id:0x0x500008167 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context225.preventuseridlesleep" 00:32:08  id:0x0x100008166 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context227.preventuseridledisplaysleep" 00:32:08  id:0x0x500008169 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context227.preventuseridlesleep" 00:32:08  id:0x0x100008168 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context230.preventuseridledisplaysleep" 00:32:08  id:0x0x50000816f [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context230.preventuseridlesleep" 00:32:08  id:0x0x10000816e [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context233.preventuseridledisplaysleep" 00:32:08  id:0x0x500008175 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context233.preventuseridlesleep" 00:32:08  id:0x0x100008174 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context236.preventuseridledisplaysleep" 00:32:08  id:0x0x50000817b [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context236.preventuseridlesleep" 00:32:08  id:0x0x10000817a [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context238.preventuseridledisplaysleep" 00:32:08  id:0x0x50000817f [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context238.preventuseridlesleep" 00:32:08  id:0x0x10000817e [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context240.preventuseridledisplaysleep" 00:32:08  id:0x0x500008183 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context240.preventuseridlesleep" 00:32:08  id:0x0x100008182 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context241.preventuseridledisplaysleep" 00:32:08  id:0x0x500008185 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:33:25 +0800 Assertions          	PID 226(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context241.preventuseridlesleep" 00:32:08  id:0x0x100008184 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:34:07 +0800 Start               	powerd process is started                                                  	          
+2026-12-24 00:37:36 +0800 Assertions          	PID 1159(Electron) Summary NoIdleSleepAssertion "Electron" 00:00:21  id:0x0x100008235 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:37:36 +0800 Assertions          	PID 226(coreaudiod) Summary PreventUserIdleSystemSleep "com.apple.audio.IOAudioHDAEngine:0.context.preventuseridlesleep" 00:02:20  id:0x0x1000080ce [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:37:36 +0800 Assertions          	PID 0(kernel_task) Released Idle Sleep Preventer "IODisplayWrangler"  id:0x0x0 [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:37:36 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:00  id:0x0xd00008236 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 00:37:36 +0800 Assertions          	PID 1159(Electron) Released NoIdleSleepAssertion "Electron" 00:00:21  id:0x0x100008235 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 00:37:36 +0800 Assertions          	PID 226(coreaudiod) TurnedOff PreventUserIdleSystemSleep "com.apple.audio.IOAudioHDAEngine:0.context.preventuseridlesleep" 00:02:20  id:0x0x1000080ce [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 00:37:50 +0800 Assertions          	PID 111(powerd) TimedOut InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:13  id:0x0xd00008236 [System: DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 00:37:50 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=active Using AC (Charge:100%)           
+2026-12-24 00:37:51 +0800 Wake Requests       	[process=dasd request=SleepService deltaSecs=14448 wakeAt=2026-12-24 04:38:40 info="com.apple.dasd:0:com.apple.apsd.apprefresh"] [process=dasd request=TimerPlugin deltaSecs=1798 wakeAt=2026-12-24 01:07:50 info="com.apple.dasd:501:com.apple.photoanalysisd.internal"] [process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-24 02:37:50 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7245 wakeAt=2026-12-24 02:38:36] [*process=powerd request=UserWake deltaSecs=75 wakeAt=2026-12-24 00:39:07 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 00:37:51 +0800 PM Client Acks      	Delays to Sleep notifications: [com.apple.bluetooth.sleep is slow(537 ms)] [com.apple.apsd is slow(1586 ms)]           
+2026-12-24 00:40:31 +0800 Failure             	Failure during sleep: 0x0000001F : EFI/Bootrom Failure after last point of entry to sleep	          
+2026-12-24 00:40:31 +0800 Start               	powerd process is started                                                  	          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context90.preventuseridledisplaysleep" 00:01:05  id:0x0x500008013 [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context90.preventuseridlesleep" 00:01:05  id:0x0x100008012 [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context95.preventuseridledisplaysleep" 00:01:05  id:0x0x50000801d [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context95.preventuseridlesleep" 00:01:05  id:0x0x10000801c [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context99.preventuseridledisplaysleep" 00:01:05  id:0x0x500008025 [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context99.preventuseridlesleep" 00:01:05  id:0x0x100008024 [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context103.preventuseridledisplaysleep" 00:01:05  id:0x0x50000802d [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context103.preventuseridlesleep" 00:01:05  id:0x0x10000802c [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context108.preventuseridledisplaysleep" 00:01:05  id:0x0x500008037 [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context108.preventuseridlesleep" 00:01:05  id:0x0x100008036 [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleDisplaySleep "com.apple.audio.context119.preventuseridledisplaysleep" 00:01:04  id:0x0x500008042 [System: PrevIdle]          
+2026-12-24 00:41:37 +0800 Assertions          	PID 217(coreaudiod) Released PreventUserIdleSystemSleep "com.apple.audio.context119.preventuseridlesleep" 00:01:04  id:0x0x100008041 [System: PrevIdle]          
+2026-12-24 00:42:24 +0800 Assertions          	PID 217(coreaudiod) Summary PreventUserIdleSystemSleep "com.apple.audio.IOAudioHDAEngine:0.context.preventuseridlesleep" 00:00:28  id:0x0x10000818a [System: PrevIdle DeclUser kDisp]          
+2026-12-24 00:42:24 +0800 Assertions          	PID 0(kernel_task) Released Idle Sleep Preventer "IODisplayWrangler"  id:0x0x0 [System: PrevIdle DeclUser kDisp]          
