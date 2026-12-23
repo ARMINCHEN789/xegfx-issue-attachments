@@ -1,0 +1,50 @@
+DC9 sleep test — GU603ZM (ADL-H, internal panel display 13), XeGfx v0.2.2-beta.1
+=================================================================================
+
+Timeline (2026-12-24, all local +0800):
+00:34:07  boot with `-xefbsleep` boot-arg — normal accelerated desktop (auto-ignition OK,
+          debug.xeaccel_iop_ok climbing, xeaccelfb=1)
+~00:36    `sudo sysctl debug.xefb_power=229376` (confirmed: debug.xefb_power = 229376)
+~00:38    Apple menu -> Sleep. System entered sleep (keyboard backlight sequence observed).
+~00:40    Wake attempt: keyboard backlight responds to keypresses (OS alive), panel stays
+          BLACK permanently. Screen never came back.
+~00:44    Forced power-off (hold power button).
+00:40:30* new boot (boottime 00:40:30; *clock note: kernel boottime recorded 00:40:30)
+          -> driver stuck at stage 0, debug.xeaccelfb / xeaccel_iop_ok sysctls ABSENT,
+          no hardware acceleration, heavy UI lag, dynamic wallpapers blank.
+          (-xefbsleep was still present; note the 00:34 boot WITH -xefbsleep ignited fine,
+          so the un-ignited state is a residue of the dirty power-off during the failed
+          wake, not the flag itself. After removing -xefbsleep and rebooting, ignition
+          returned — see follow-up.)
+
+Key readings:
+
+1. During the black-screen state (OS alive, panel off), debug.xefb_power_info:
+   dc9 0 err 0 | panel on capable 1 count 0 err -1 down 0 ms up 0 ms aux 0 ms
+   -> The display pipe NEVER completed a DC9 power-down cycle (dc9 0, panel cycle
+      count 0). The failure mode is not "DC9 exit broken"; the panel simply never
+      came back on wake and stayed off.
+
+   Full dump (for reference):
+   set 38000 top 5 of 6 cursor 144 blocks sagv 35 us latency 3 54 70 102 147 147 |
+   plane 8000c040 0000c040 00004007 00004007 00004007 00004007 80034112 00004007 |
+   cursor 8000c008 00000000 ... | buf 076f0000 07ff0770 arb 00000000 status 60000000 |
+   clkreq 00040000 (firmware 00040000) dcpr 0000a488 00000016 (firmware 00000016)
+   vblank mask fff9fffe | dmc ssp 00000000 htp 00000000 prog0 c93a06d0 dc_state_en 00000000
+   load -1 | qgv global 00000000 dclk 0 0 0 0 psf 00000000 request 000 reply 00000000
+   tries -1 | psr ctl 00100001 status 04000000 perf 0 dbg 04008000 sink v0 caps 00 tps3 0
+   sync 0 err -1 | panel on capable 1 count 0 err -1 ... dc9 0 err 0 (wells 00000000
+   dc 00000000 cdclk 00000000 dbuf 00000000) | wells driver 0000fc0f (firmware 0000fc0f)
+   bios 00005405 fuse 8e380000 dbuf c040c000 c040c000
+
+2. After forced power-off + reboot: debug.xegfx_stage = 0, xeaccelfb / iop_ok missing,
+   WindowServer alive but software rendering (UI lag, blank dynamic wallpapers).
+
+Attachments (ARMINCHEN789/xegfx-issue-attachments -> dc9-sleep-adlh/):
+- dc9-wake-fail-lockscreen-IMG_0300.jpg   (photo: lock screen while compositing has no GPU,
+                                           wallpaper area = flat white/black rectangles)
+- after-reboot-no-accel-screenshot.png    (screenshot: About This Mac after reboot, no accel)
+
+Summary: on ADL-H (display 13) sleep enters normally but the panel never returns on wake
+(dc9 0 / panel count 0 during the black state); forced power-off leaves the driver
+un-ignited on the next boot until a clean reboot.
