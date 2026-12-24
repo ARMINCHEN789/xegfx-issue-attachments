@@ -1,0 +1,34 @@
+Graphics/Displays:
+
+    Intel Xe Graphics:
+
+      Chipset Model: Intel Xe Graphics
+      Type: GPU
+      Bus: Built-In
+      VRAM (Dynamic, Max): 18432 MB
+      Vendor: Intel
+      Device ID: 0xffff
+      Revision ID: 0x000c
+      Metal Support: Metal 4
+      Displays:
+        Built-in Display:
+          Resolution: 1920 x 1200 (WUXGA - Widescreen Ultra eXtended Graphics Array)
+          UI Looks like: 1920 x 1200 @ 165.00Hz
+          Framebuffer Depth: 24-Bit Color (ARGB8888)
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Connection Type: Internal
+
+    NVIDIA GeForce RTX 3060 Laptop GPU:
+
+      Chipset Model: NVIDIA GeForce RTX 3060 Laptop GPU
+      Type: GPU
+      Bus: PCIe
+      PCIe Lane Width: x8
+      VRAM (Total): 6 GB
+      Vendor: NVIDIA (0x10de)
+      Device ID: 0x2520
+      Revision ID: 0x00a1
+      Metal Support: Metal 4
+

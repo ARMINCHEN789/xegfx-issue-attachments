@@ -1,0 +1,116 @@
+xegfx: vm: no contiguous search in the frame, pool 64 MB
+xegfx: vm: vmap selftest 0 (3+1+5 pages, entered 9/9: 1 1 1 1 1 1 1 1 1)
+xegfx: iGPU 8086:46a6 stolen base 0x70800000 size 64 MiB
+xegfx: no IOMMU, DMA addresses are physical
+xegfx: newbus root0 state 30 driver root
+xegfx: newbus   pcib0 state 30 driver pcib
+xegfx: newbus     pci0 state 30 driver pci
+xegfx: newbus       hostb0 state 30 driver hostb pci 8086:4641 class 060000
+xegfx: newbus       vgapci0 state 30 driver vgapci pci 8086:46a6 class 030000
+xegfx: newbus         drmn0 state 10 driver -
+xegfx: newbus       ? state 10 driver - pci 8086:5182 class 060100
+xegfx: devclass root:
+xegfx: devclass pcib:
+xegfx: devclass pci:
+xegfx: devclass hostb:
+xegfx: devclass vgapci:
+xegfx: devclass drmn:
+<6>[drm] Got Intel graphics stolen memory base 0x70800000, size 0x4000000
+drmn0: [drm] xegfx: display left alone (compat.linuxkpi.i915_xegfx_no_display)
+drmn0: [drm] xegfx: stolen allocator starts at 0xfa0000, after the boot framebuffer
+drmn0: successfully loaded firmware image 'i915/adlp_guc_70.bin'
+drmn0: successfully loaded firmware image 'i915/tgl_huc.bin'
+drmn0: [drm] xegfx: boot framebuffer GGTT 0x0+0xfa0000 kept: 0
+drmn0: [drm] GT0: GuC firmware i915/adlp_guc_70.bin version 70.49.5
+drmn0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+drmn0: [drm] GT0: HuC: authenticated for all workloads
+drmn0: [drm] GT0: GUC: submission enabled
+drmn0: [drm] GT0: GUC: SLPC enabled
+drmn0: [drm] GT0: GUC: RC enabled
+<6>[drm] Initialized i915 1.6.0 for drmn0 on minor 0
+XeGfx: ran 57 sysinit_set entries
+xegfx: newbus root0 state 30 driver root
+xegfx: newbus   pcib0 state 30 driver pcib
+xegfx: newbus     pci0 state 30 driver pci
+xegfx: newbus       hostb0 state 30 driver hostb pci 8086:4641 class 060000
+xegfx: newbus       vgapci0 state 30 driver vgapci pci 8086:46a6 class 030000
+xegfx: newbus         drmn0 state 30 driver drmn
+xegfx: newbus           drm128 state 10 driver -
+xegfx: newbus           drm0 state 10 driver -
+xegfx: newbus       ? state 10 driver - pci 8086:5182 class 060100
+xegfx: devclass root:
+xegfx: devclass pcib:
+xegfx: devclass pci:
+xegfx: devclass hostb:
+xegfx: devclass vgapci: drmn
+xegfx: devclass drmn:
+xegfx: devclass misc:
+xegfx: devclass drm:
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 21 pid 204 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 21 pid 204 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 21 pid 204 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 21 pid 204 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 58 pid 130 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 58 pid 130 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 58 pid 130 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 58 pid 130 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 95 pid 585 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 95 pid 585 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 95 pid 585 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 95 pid 585 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 141 pid 621 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 141 pid 621 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 141 pid 621 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 141 pid 621 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 183 pid 559 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 183 pid 559 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 183 pid 559 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 183 pid 559 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 219 pid 550 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 219 pid 550 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 219 pid 550 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 219 pid 550 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 255 pid 661 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 255 pid 661 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 255 pid 661 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 255 pid 661 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 291 pid 656 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 291 pid 656 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 291 pid 656 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 291 pid 656 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 327 pid 679 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 327 pid 679 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 327 pid 679 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 327 pid 679 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 363 pid 672 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 363 pid 672 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 363 pid 672 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 363 pid 672 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 399 pid 209 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 399 pid 209 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 399 pid 209 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 399 pid 209 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 449 pid 691 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 449 pid 691 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 449 pid 691 -> errno 2
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 493 pid 688 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 493 pid 688 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 493 pid 688 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 493 pid 688 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 529 pid 684 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 529 pid 684 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 529 pid 684 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 529 pid 684 -> errno 19
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 449 pid 691 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 584 pid 618 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 584 pid 618 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 584 pid 618 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 584 pid 618 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 638 pid 704 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 638 pid 704 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 638 pid 704 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 638 pid 704 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 2151 pid 618 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 2151 pid 618 -> errno 19
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 2151 pid 618 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 2151 pid 618 -> errno 19

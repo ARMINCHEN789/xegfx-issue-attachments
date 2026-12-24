@@ -1,0 +1,126 @@
+== kext
+   85    0 0xffffff80061e6000 0x30000    0x30000    com.labrouss.S0ixStandby (0.10.23) 05DD2548-D623-3D45-9425-E3F3560B6D23 <19 17 9 7 6 3 1>
+
+== S0ixStandby properties
+      "Last halt C-state percent" = {"CC7 (boot core)"=99,"CC6 (boot core)"=0,"PC8"=0,"PC10"=0,"PC6"=0,"PC9"=0,"PC2"=99}
+      "PME status at wake" = "none of 19 bus-0 functions had PME_Status set at wake"
+      "C-state meter" = Yes
+      "EC GPE now" = "enabled"
+      "Residency counter at wake" = 0
+      "DSM AMD mask" = 0
+      "Power button" = "fixed feature (PM1 PWRBTN_EN arms the wake); FADT flags 0x0023c4e5 (LOW_POWER_S0_IDLE yes)"
+      "Power button device" = "\_SB.PWRB: _PRW none, PRW0 none"
+      "Total residency us" = 0
+      "Wi-Fi driver" = "00:14.3 8086:51f0: IOPCIEDeviceWrapper/AirportItlwm"
+      "Lid device" = "\_SB.PC00.LPCB.EC0.LID: _PRW none, PRW0 none"
+      "LPIT source" = "getACPITableData"
+      "Residency counter frequency" = 8197
+      "Sleep count" = 1
+      "HPET comparator fix" = "on: HPET 0xfed00000 CONF 0x2 CNT 0x0; cleared 4 comparator(s) so far (timers 0xf)"
+      "TPM CRB" = "TPM2 table: control area 0xfed40040, start method 7 (CRB); not touched (-s0ixtpmidle)"
+      "Residency counter at start" = 0
+      "Last sleep type" = 7
+      "Last SLP_S0 blockers at halt" = ("HDA_PGD0","HDA_PGD3","CSE","CNVI")
+      "PKG_CST_CONFIG_CONTROL" = "0x74008008: limit C10, CFG lock on, pkg demotion off/undemote on"
+      "On AC (last check)" = Yes
+      "DSM Intel mask" = 127
+      "SLP_S0 blocker report" = "Alder Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)"
+      "Last C-state percent" = {"PC10"=0,"PC8"=0,"PC2"=99,"PC6"=0,"PC9"=0}
+      "EC wakes" = 1
+      "S0ixPlatforms" = {"cpu-ba"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Name"="Raptor Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-a6"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Comet Lake-U (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108},"cpu-9a"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Name"="Alder Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-8c"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Non-blocking IPs"=("ISH"),"Name"="Tiger Lake-LP","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-66"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Cannon Lake (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108},"cpu-a5"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Comet Lake-H/S (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108}}
+      "DSM function filter" = "0xffffffff"
+      "EC GPE at last halt" = "disabled by macOS"
+      "Last residency us" = 0
+      "Last LPM substates" = "S0i2.0 0.000s, S0i3.0 0.000s (LPM_EN 0x1)"
+      "PM1_EN during halt" = "0x0120 at the halt (PWRBTN_EN on, RTC_EN off, SLPBTN_EN off), 0x0120 after"
+      "DSM enabled" = Yes
+      "Residency counter address" = "0xfe00193c"
+      "LPIT status" = "ok"
+      "AC RTC wake blocks" = 1
+      "Last wake source" = "PWRBTN, RTC, GPE 0x4e, GPE 0x6e (EC)"
+      "Last DSM entry/exit" = Yes
+      "Last 0xE2 at sleep" = "0x74008008 (limit C10)"
+      "Last action span ns" = 43986780
+      "AC RTC wake block" = "armed: PM1_EN at I/O 0x1802 (RTC_EN now clear)"
+      "Last cycle resumed from hibernation" = No
+      "Last gating status at halt" = "fced7f473c4070dcfd"
+      "Sleep trace" = "off (boot-arg s0ixtrace=0xNN, see docs/SLEEP-TRACE.md)"
+      "EC wake" = "off (boot-arg -s0ixecwake): EC GPE 0x6e (EC0), enable at I/O 0x187d bit 6"
+      "D3 unbound devices" = No
+      "Live SLP_S0 blockers" = ("XHCI","HDA_PGD0","HDA_PGD3","LPSS","CSE","CNVI")
+      "SOL PCI PM" = "no Intel serial (AMT SOL) function at 00:16.3"
+      "Last halt TSC ticks" = 801320004750
+      "Battery full state" = "on AC, not charging (4154/4154)"
+      "Last residency ticks" = 0
+      "DSM Microsoft mask" = 0
+      "CPU model" = 154
+      "Wake GPEs armed during halt" = "GPE 0x69, GPE 0x6d"
+      "Last TSC ticks" = 801434539248
+
+== Last sleep (computed)
+Asleep (TSC):  5.0 min
+S0ix (SLP_S0): 0.0 % (0.0 s)
+C-states (% of sleep):
+  PC10=0  PC8=0  PC2=99  PC6=0  PC9=0
+Halt window on the boot CPU (% of halt):
+  CC7 (boot core)=99  CC6 (boot core)=0  PC8=0  PC10=0  PC6=0  PC9=0  PC2=99
+Since boot:    1 sleeps, 0 dark wakes, 0.1 h asleep
+Live (awake, every 10 s; many IPs are normally on while awake):
+  XHCI,HDA_PGD0,HDA_PGD3,LPSS,CSE,CNVI
+Likely SLP_S0 blockers (IPs still powered at the halt):
+  HDA_PGD0,HDA_PGD3,CSE,CNVI
+
+== GPU (-s0ixgpuprobe / -s0ixgpureset)
+  GPU = 00:02.0 8086:46a6, no reset (tested on Tiger Lake only; -s0ixgpureset enables it)
+  GPU retained count = 1
+  GPU state after sleep = retained (status page / execlist mode)
+  GPU registers at sleep = D0 cmd=407 pmcsr=0 bar0=40:16000004 HWS_PGA=fedfe000 GFX_MODE=8 EL_STAT_LO=18001 EL_STAT_HI=0 CSB_PTR=7007 HEAD=0 TAIL=0 MI_MODE=200 BCS_HWS=fedec000 BCS_MODE=8 GPR0=0 GDRST=0
+  GPU registers at wake = D0 cmd=400 pmcsr=0 bar0=40:16000004 (decode was off, enabled for the read) HWS_PGA=fedfe000 GFX_MODE=8 EL_STAT_LO=18001 EL_STAT_HI=0 CSB_PTR=7007 HEAD=0 TAIL=0 MI_MODE=200 BCS_HWS=fedec000 BCS_MODE=8 GPR0=0 GDRST=0
+  WhateverXe retained-GT hook (TGLS0SleepHookRouted): not reported
+
+== Display power (DMC / DC states)
+  Display power at wake = DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00005405, CTL2 0x0000fc0f, SOUTH_CHICKEN1 0x00000901
+  Display power at sleep = DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00005405, CTL2 0x0000fc0f, SOUTH_CHICKEN1 0x00000901
+  Display DMC at sleep = loaded: program 0x0c0a4040, ssp base 0x00000000, htp 0x00000000
+  Display power now = DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00005405, CTL2 0x0000fc0f, SOUTH_CHICKEN1 0x00000901
+  Display power 15 s after wake = DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00005405, CTL2 0x0000fc0f, SOUTH_CHICKEN1 0x00000901
+  Display DMC at wake action = loaded: program 0x0c0a4040, ssp base 0x00000000, htp 0x00000000
+  Display DMC firmware = loaded: program 0x0c0a4040, ssp base 0x00000000, htp 0x00000000
+
+== Deep Idle
+      "IOPMDeepIdleSupported" = Yes
+      "IOPMSystemSleepType" = 7
+
+== Battery
+  Battery full state = on AC, not charging (4154/4154)
+
+== S0ixStandby log (Recent log, kept by the kext; 0.5.3+)
+  1.159 LPIT residency counter at 0xfe00193c, 32-bit, 8197 Hz, now 0
+  1.160 HPET at 0xfed00000: CONF 0x2, CNT 0x0, standing match mask 0xf, fix on
+  1.160 MSR 0xE2 0x74008008: limit C10, CFG lock on, pkg demotion off/undemote on
+  1.160 AC RTC wake block armed: PM1_EN at I/O 0x1802 (RTC_EN now clear)
+  1.160 EC wake off (boot-arg -s0ixecwake): EC GPE 0x6e (EC0), enable at I/O 0x187d bit 6
+  1.163 started on PEPD (Intel 0x7f, Microsoft 0x0, AMD 0x0, dsm on)
+  11.163 GPU 00:02.0 8086:46a6, no reset (tested on Tiger Lake only; -s0ixgpureset enables it)
+  31.160 Wi-Fi driver 00:14.3 8086:51f0: IOPCIEDeviceWrapper/AirportItlwm
+  343.671 PME status at wake: none of 19 bus-0 functions had PME_Status set at wake
+  344.171 wake #1: C-states over 801434539248 TSC ticks: PC2=99% PC6=0% PC8=0% PC9=0% PC10=0%
+  344.171 IPs still powered at the Deep Idle halt (likely S0ix blockers): HDA_PGD0 HDA_PGD3 CSE CNVI
+  344.171 wake #1: GPU retained
+  344.171 wake #1: display DC5->DC6 +0 during sleep
+  344.172 wake #1: sleep type 7, SLP_S0 residency 0 us (0 ticks)
+
+== kernel log (this boot)
+  (none: run with sudo for dmesg)
+
+== Suggestions (hints from other machines, not a verdict; one change at a time)
+ 1. PC10 only 0 %: the display power wells were still on at sleep (CTL1 0x00005405, CTL2 0x0000fc0f).
+    That's for the display driver: WhateverXe with the display sleep wells patch (-wex-d13-sleep-wells, #299),
+    or with NootedGreen the eDP / DMC / HPD steps from #7. docs/SETUP.md "Recommended setup".
+ 2. PCI devices without a macOS driver stay in D0 through the sleep: add -s0ixd3.
+    On Alder/Raptor Lake the CPU-side ones (IPU, GNA, DPTF, VMD, Type-C xHCI / Thunderbolt DMA) can keep
+    the package at PC2/PC3 without appearing in the PCH blocker list.
+ 3. Intel Wi-Fi without -s0ixwifipm: add it so the card is put in D3 for sleep.
+ 4. PCH blocks still on at the halt (HDA_PGD0,HDA_PGD3,CSE,CNVI) are skipped until the package reaches PC10: fix the above first.
+ 5. Lid \_SB.PC00.LPCB.EC0.LID: it has no _PRW, so macOS arms no GPE for it. If opening the lid doesn't wake it, run macos/wake-ssdt-gen.sh.
+Already set this boot (not suggested again): -s0ixacnortc

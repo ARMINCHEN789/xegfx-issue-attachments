@@ -1,0 +1,6 @@
+2026-12-24 18:06:55 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:100%) 885 secs  
+2026-12-24 18:06:56 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-24 20:06:55 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=6929 wakeAt=2026-12-24 20:02:25] [*process=powerd request=UserWake deltaSecs=164 wakeAt=2026-12-24 18:09:41 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 18:21:39 +0800 Assertions          	PID 242(mDNSResponder) Created MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd0000872b [System: PrevIdle BGTask SRPrevSleep kCPU]          
+2026-12-24 18:21:39 +0800 Assertions          	PID 242(mDNSResponder) Released MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd0000872b [System: PrevIdle BGTask SRPrevSleep kCPU]          
+2026-12-24 18:21:40 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB RTC/User Using AC (Charge:100%)           
+2026-12-24 18:21:40 +0800 WakeTime            	WakeTime: 1.162 sec                                                        	          

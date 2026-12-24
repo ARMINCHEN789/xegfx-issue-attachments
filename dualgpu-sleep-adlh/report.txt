@@ -1,0 +1,62 @@
+Dual-GPU configuration sleep report (XeGfx 0.2.2-beta.1 + NullMoth 3.4.1)
+=========================================================================
+
+Machine: ROG Zephyrus M16 GU603ZM, i7-12700H, iGPU 8086:46a6 (display 13),
+dGPU RTX 3060 Laptop 10de:2520, macOS 26.7.3.
+
+Setup: XeGfx drives the internal panel (2560x1600@165, Metal 4, stage 7).
+NullMoth NVRM/NVAccel/NVRMFB/NVRMAGDC + NMTrust are loaded and the RTX 3060
+enumerates as a second Metal 4 device. Sleep chain: S0ixStandby Deep Idle,
+boot-args -xefbsleep -s0ixacnortc, pmset hibernatemode/standby/powernap/
+tcpkeepalive all 0.
+
+Three successful sleep/wake cycles on this dual-GPU configuration:
+
+1. 13:58:01 -> 14:03:06  manual sleep, 5m05s, 0 dark wakes, WakeTime 1.166s
+2. 14:28:00 -> 14:34:25  manual sleep, 6m25s, 0 dark wakes, WakeTime 1.139s
+   (a GaugingMitigationActions wake was scheduled 3s after sleep entry and
+   was correctly blocked by -s0ixacnortc)
+3. 18:06:55 -> 18:21:40  automatic idle sleep (system-initiated, no manual
+   action), 15m45s, 0 dark wakes, WakeTime 1.162s. We fixed our audio
+   daemon to stop holding an IOAudioHDAEngine PreventUserIdleSystemSleep
+   assertion when idle, and idle sleep now works for the first time.
+
+NVRM participates in sleep on this config: at sleep entry the log shows
+"NVRM driver is slow (msg: SetState to 0) (4273 ms)" - the RTX does a full
+state transition (slow but successful), and after wake both GPUs are
+healthy: XeGfx stage 7 / xeaccelfb=1, RTX Metal 4, WindowServer unchanged,
+zero crashes, clean xegfx.log (116 lines, no MMIO errors).
+
+Remaining issue - display power wells stay powered during sleep
+---------------------------------------------------------------
+The system sleeps (Deep Idle type 7, GPU state retained, wake is very
+stable) but the panel never loses power. Physically the screen is black
+with backlight off, yet it is clearly not the "fully powered-down" black -
+and the registers agree, identical before sleep / during sleep / after wake:
+
+  Display power at sleep = DC_STATE_EN 0x00000000 (DC5/DC6 off),
+    DC3->DC5 0, DC5->DC6 0, DC3CO 0,
+    PWR_WELL_CTL1 0x00005405, PWR_WELL_CTL2 0x0000fc0f,
+    SOUTH_CHICKEN1 0x00000901
+
+  Display power at wake  = (exactly the same values)
+  DC5->DC6 during sleep  = +0
+
+Consequence: SLP_S0 residency 0%, PC10 = 0, PC2 = 99% (CC7 99%), halt
+blockers HDA_PGD0 / HDA_PGD3 / CSE / CNVI, live blockers also show
+XHCI / LPSS. We believe the always-on display power wells are the primary
+reason the package never drops below PC2 on this machine.
+
+WhateverXe has -wex-d13-sleep-wells (#299) for exactly this; XeGfx has no
+equivalent switch today. Whenever you add display-sleep power-well handling
+to XeGfx we are happy to retest - both the power numbers and the wake path
+(keeping GPU state retained has made wakes rock solid, so we are aware
+powering wells down may need its own wake validation).
+
+Files:
+- pmset-timeline.txt          sleep/wake timeline, rounds 1-2
+- pmset-idle-sleep-1806.txt   timeline of the automatic idle sleep (round 3)
+- s0ix-status.txt             full S0ix/deep-idle diagnostics incl. the
+                              display power well register dumps
+- displays.txt                system_profiler display output (both GPUs)
+- xegfx.log                   driver log for the 13:58 boot (clean)
