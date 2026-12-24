@@ -1,0 +1,745 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-24 03:21:43.475 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 1, flags 00000000 (usable 0)
+2026-12-24 03:21:43.475 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: power: setPowerState 1, 0 ms after will-change
+2026-12-24 03:21:43.503 Df kernel[0:414] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000004 (state 4)
+2026-12-24 03:21:43.506 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: power: down to state 1 after 30 ms, WindowServer had blanked the display (wsaa 00000004)
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: scanout flip: back to the GOP surface 00000000 for display sleep, live after 2 ms
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 0: FUSE_STATUS=8e380000 PWR_WELL_CTL1=00005405 PWR_WELL_CTL2=0000fc0f DC_STATE_EN=00000000 CDCLK_CTL=00380458 CDCLK_PLL_ENABLE=c000001d
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 6: DSSM=40000000 DBUF_CTL_S0=c040c000 DBUF_CTL_S1=c040c000 DPLL0_ENABLE=00000000 DPLL1_ENABLE=cc000000 DPCLKA_CFGCR0=01e07801
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 12: DPLL0_CFGCR0=018001d4 DPLL0_CFGCR1=00002644 PORT_COMP_DW0_A=80005f28 PHY_MISC_A=23000000 DDI_BUF_CTL_A=80000006 DDI_BUF_CTL_B=00000080
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 18: AUX_CH_CTL_A=2c20023f PP_STATUS=80000008 PP_CONTROL=00000067 PP_ON_DELAYS=00010001 PP_OFF_DELAYS=07d00001 BLC_PWM_CTL=80000000
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 24: BLC_PWM_FREQ=00004b00 BLC_PWM_DUTY=00001a2d TRANS_CLK_SEL_A=10000000 TRANS_DDI_FUNC_CTL_A=8a000106 DP_TP_CTL_A=80000300 DP_TP_STATUS_A=00700000
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 30: TRANS_HTOTAL_A=0a9f09ff TRANS_VTOTAL_A=06c3063f TRANS_CONF_A=c0000000 PIPE_SRCSZ_A=077f04af PLANE_CTL_1_A=94000008 PLANE_STRIDE_1_A=000000a0
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 36: PLANE_SURF_1_A=00000000 PLANE_BUF_1_A=076f0000 CUR_CTL_A=00000023 DE_PIPE_IMR_A=fff9ffff PSR_CTL_A=00100001 GUC_STATUS=00000000
+2026-12-24 03:21:43.510 Df kernel[0:17b] (XeGfxIntelFB) XeGfxIntelFB: sleep down (state 1) 42: RC_CONTROL=00000000 RC_STATE=00000000
+2026-12-24 03:21:43.554 Df kernel[0:855] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 1, 78 ms after setPowerState
+2026-12-24 03:22:01.965 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:22:01.965 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:22:01.965 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:22:01.965 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:22:02.019 Df kernel[0:24b] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 0, flags 00000000 (usable 0)
+2026-12-24 03:22:02.019 Df kernel[0:4f06] (XeGfxIntelFB) XeGfxIntelFB: power: setPowerState 0, 0 ms after will-change
+2026-12-24 03:22:02.019 Df kernel[0:855] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 0, 0 ms after setPowerState
+2026-12-24 03:24:03.089 Df kernel[0:4f15] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 1, flags 00000000 (usable 0)
+2026-12-24 03:24:03.089 Df kernel[0:4f15] (XeGfxIntelFB) XeGfxIntelFB: power: setPowerState 1, 0 ms after will-change
+2026-12-24 03:24:03.089 Df kernel[0:855] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 1, 0 ms after setPowerState
+2026-12-24 03:24:03.089 Df kernel[0:855] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #7)
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #7)
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:24:03.091 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:24:04.089 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: vk: completion witness 106 missing after its fence signalled (slot holds 0; 1 so far in loginwindow) - its pool and pages are leaked, the backend stays on
+2026-12-24 03:24:04.092 Df kernel[0:4d7d] (XeGfx) xegfx: ioctl 0x80406469 (nr 0x69) inst 418 pid 209 -> errno 5
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: vk: queue submit -> -4; disabling backend and retaining uncertain in-flight resources
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: vk: device lost in loginwindow: queue submit -> VK_ERROR_DEVICE_LOST (-4) after 0 ms, submitted for -[XeMTLCommandBuffer(EventSubmission) nvmtlSubmitAhead], device up 533 s: the GPU channel was already dead when work was queued (an earlier fault or reset; see the fault-context lines above)
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: queue submit failed
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: 107 submits recorded, last sequence 107; 33 deaths recorded (sequence = this process's queue submits; the channel semaphore follows it)
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 107 cb 0x7f7acb071c00: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 106 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 105 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 104 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 103 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 102 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 101 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 100 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 99 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 98 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 97 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: submit seq 96 cb 0x7f7acbb70800: 0 dispatches in all
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb8a7400 96x125 fmt 58 placed "rb:surface-pool.12"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7ac9861800 56x121 fmt 58 placed "rb:surface-pool.8"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb8f1e00 89x123 fmt 58 placed "rb:surface-pool.11"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7ac8810a00 89x123 fmt 58 placed "rb:surface-pool.20"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb49cc00 28x88 fmt 58 placed "rb:surface-pool.15"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb157a00 92x125 fmt 58 placed "rb:surface-pool.5"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7ac9877000 96x125 fmt 58 placed "rb:surface-pool.17"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb4ed200 89x123 fmt 58 placed "rb:surface-pool.16"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7ac9992600 89x123 fmt 58 placed "rb:surface-pool.9"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb46c400 28x88 fmt 58 placed "rb:surface-pool.14"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb4f8800 56x121 fmt 58 placed "rb:surface-pool.19"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb8d1200 56x121 fmt 58 placed "rb:surface-pool.10"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acb427400 92x125 fmt 58 placed "rb:surface-pool.13"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7aca0bc200 96x125 fmt 58 placed "rb:surface-pool.4"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 105: image view 0x7f7acbb8c000 394x126 fmt 58 placed "rb:surface-pool.3"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb1b1e00 394x126 fmt 83 own memory "rb:shared-texture.8"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb1d6600 394x126 fmt 127 own memory "rb:shared-texture.9"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: heap slot 13
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7ace8ec000 416x128 fmt 76 own memory "rb:shared-texture.7"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: heap slot 6
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb8d8800 416x128 fmt 83 own memory "rb:shared-texture.1"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb909800 416x128 fmt 127 own memory "rb:shared-texture.2"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb14fa00 396x128 fmt 83 own memory "rb:shared-texture.5"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb160800 396x128 fmt 127 own memory "rb:shared-texture.6"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: heap slot 7
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb8c4a00 416x128 fmt 97 own memory "rb:shared-texture.0"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: heap slot 10
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7ac98bae00 416x128 fmt 83 own memory "rb:shared-texture.4"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: heap slot 9
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7ac9877800 416x128 fmt 83 own memory "rb:shared-texture.3"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7ace8ea800 394x126 fmt 58 placed "rb:surface-pool.2"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7ace8ac600 396x128 fmt 58 placed "rb:surface-pool.1"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: died at seq 7: image view 0x7f7acb875c00 396x128 fmt 58 placed "rb:surface-pool.0"
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: 33 deaths within the last 256 submits, 0 dispatches bound a dead image
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 105 0x7420a0000..0x7420ac000 48 | 105 0x742060000..0x742068000 32 | 105 0x742090000..0x74209c000 48 | 105 0x742170000..0x74217c000 48 |
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 105 0x7420d0000..0x7420d3000 12 | 105 0x742020000..0x74202c000 48 | 105 0x742140000..0x74214c000 48 | 105 0x742130000..0x74213c000 48 |
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 105 0x742070000..0x74207c000 48 | 105 0x7420c0000..0x7420c3000 12 | 105 0x742160000..0x742168000 32 | 105 0x742080000..0x742088000 32 |
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 105 0x7420b0000..0x7420bc000 48 | 105 0x742010000..0x74201c000 48 | 105 0x7420f0000..0x742122000 200 | 7 0x740000500..0x740010500 64 pooled placed |
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 7 0x7420a0000..0x7420d2000 200 | 7 0x742060000..0x742092000 200 | 7 0x742010000..0x742042000 200 | 7 0x740088600..0x740088800 0 pooled placed |
+2026-12-24 03:24:04.093 Df loginwindow[209:4d7d] (NVMTLDriverXe) NullMoth: fault context: 20 of 20 buffer deaths within the last 256 submits shown (20 recorded in all)
+2026-12-24 03:24:04.766 Df kernel[0:5036] (XeGfx) xegfx: ioctl 0x80406469 (nr 0x69) inst 1273 pid 1271 -> errno 5
+2026-12-24 03:24:07.370 Df kernel[0:4bd2] (XeGfx) xegfx: ioctl 0x80406469 (nr 0x69) inst 45 pid 204 -> errno 5
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: vk: queue submit -> -4; disabling backend and retaining uncertain in-flight resources
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: vk: device lost in WindowServer: queue submit -> VK_ERROR_DEVICE_LOST (-4) after 0 ms, submitted for -[XeMTLCommandBuffer(EventSubmission) nvmtlSubmitAhead], device up 541 s: the GPU channel was already dead when work was queued (an earlier fault or reset; see the fault-context lines above)
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: queue submit failed
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: 15601 submits recorded, last sequence 15601; 21370 deaths recorded (sequence = this process's queue submits; the channel semaphore follows it)
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15601 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15600 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15599 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15598 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15597 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15596 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15595 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15594 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15593 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15592 cb 0x7f9e45a12400: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15591 cb 0x7f9e45a12400: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: submit seq 15590 cb 0x7f9e47179a00: 0 dispatches in all
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15598: image view 0x7f9e2a837000 1920x1200 fmt 44 placed "-"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 11099
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e449ee800 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 11098
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e44813e00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 11097
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e4487f200 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 10950
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e473c3600 64x64 fmt 44 own memory "com.apple.coreanimation.ImageFilterBack"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 10949
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e472bbc00 64x64 fmt 44 own memory "com.apple.coreanimation.ImageCaptureBac"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 10820
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e47418c00 320x320 fmt 44 own memory "com.apple.coreanimation.surface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 10819
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e47416800 128x128 fmt 44 own memory "com.apple.coreanimation.ImageCaptureBac"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 10780
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e473d6c00 28x30 fmt 44 placed "com.apple.coreanimation.ImageBufferless"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: heap slot 10624
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15593: image view 0x7f9e47334000 96x30 fmt 44 placed "com.apple.coreanimation.ImageBufferless"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 11095
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e45a19800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 11096
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e459fd200 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 11094
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e45a21200 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 10942
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e44aa3800 1088x64 fmt 97 own memory "com.apple.coreanimation.surface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 10943
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e44aa5c00 192x64 fmt 97 own memory "com.apple.coreanimation.surface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 10900
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e449ffe00 384x320 fmt 44 own memory "com.apple.coreanimation.ImageRenderVibr"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 10987
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e44998200 320x384 fmt 44 own memory "com.apple.coreanimation.ImageOffscreen"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: heap slot 10948
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15591: image view 0x7f9e472c7400 1088x64 fmt 44 own memory "com.apple.coreanimation.ImageOffscreen"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15589: heap slot 11092
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15589: image view 0x7f9e45a21000 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15589: heap slot 11093
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15589: image view 0x7f9e45a70000 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15589: heap slot 11091
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15589: image view 0x7f9e45a28a00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15588: heap slot 10673
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15588: image view 0x7f9e4741ba00 320x448 fmt 97 own memory "com.apple.coreanimation.surface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: heap slot 11086
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: image view 0x7f9e4b1a2800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: heap slot 11089
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: heap slot 11085
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: image view 0x7f9e4b097000 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: heap slot 11088
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: heap slot 11090
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15587: image view 0x7f9e46322600 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15585: heap slot 11087
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15585: image view 0x7f9e4b24cc00 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15583: heap slot 11084
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15583: image view 0x7f9e4499b800 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15583: heap slot 11082
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15583: image view 0x7f9e44a0f800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15583: heap slot 11083
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15583: image view 0x7f9e44996e00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15582: heap slot 10933
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15582: image view 0x7f9e4b3e4600 64x128 fmt 44 own memory "com.apple.coreanimation.ImageOffscreen"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15582: heap slot 10936
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15582: image view 0x7f9e4b3e6200 64x128 fmt 44 own memory "com.apple.coreanimation.ImageOffscreen"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15580: heap slot 11079
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15580: image view 0x7f9e44ad6400 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15580: heap slot 11081
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15580: image view 0x7f9e44a8ba00 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15580: heap slot 11080
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15580: image view 0x7f9e44996e00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15577: heap slot 11076
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15577: image view 0x7f9e47216c00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15577: heap slot 11077
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15577: image view 0x7f9e4742b800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15577: heap slot 11078
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15577: image view 0x7f9e473c1600 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15574: heap slot 11073
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15574: image view 0x7f9e4b342800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15574: heap slot 11075
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15574: image view 0x7f9e4b38b400 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15574: heap slot 11074
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15574: image view 0x7f9e4b1cbc00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15571: heap slot 11071
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15571: image view 0x7f9e4729d800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15571: heap slot 11070
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15571: image view 0x7f9e4742b800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15571: heap slot 11072
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15571: image view 0x7f9e47216c00 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15568: heap slot 11067
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15568: image view 0x7f9e460e1c00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15568: heap slot 11068
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15568: image view 0x7f9e460b3a00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15568: heap slot 11069
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15568: image view 0x7f9e46197c00 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15565: heap slot 11066
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15565: image view 0x7f9e460f8000 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15565: heap slot 11064
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15565: image view 0x7f9e46305400 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15565: heap slot 11065
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15565: image view 0x7f9e460ea400 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15562: heap slot 11061
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15562: image view 0x7f9e448b3200 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15562: heap slot 11062
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15562: image view 0x7f9e44a84a00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15562: heap slot 11063
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15562: image view 0x7f9e44999200 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15559: heap slot 11060
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15559: image view 0x7f9e44999200 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15559: heap slot 11059
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15559: image view 0x7f9e44a85200 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15559: heap slot 11058
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15559: image view 0x7f9e44852c00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15556: heap slot 11055
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15556: image view 0x7f9e44852c00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15556: heap slot 11057
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15556: image view 0x7f9e4b342800 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15556: heap slot 11056
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15556: image view 0x7f9e4b1cbc00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15553: heap slot 11053
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15553: image view 0x7f9e44a85200 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15553: heap slot 11052
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15553: image view 0x7f9e448b3200 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15553: heap slot 11054
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15553: image view 0x7f9e4499b000 360x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15550: heap slot 11049
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15550: image view 0x7f9e470cf800 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15550: heap slot 11050
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15550: image view 0x7f9e47167e00 180x180 fmt 44 placed "com.apple.coreanimation.iosurface"
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: died at seq 15550: heap slot 11051
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: 128 deaths within the last 256 submits, 0 dispatches bound a dead image
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15598 0x745c00000..0x7464ca000 9000 | 15598 0x7402ce100..0x7402de100 64 pooled placed | 15598 0x74019e100..0x7401ae100 64 pooled placed | 15597 0x7406cb100..0x7406db100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15597 0x7406ba100..0x7406ca100 64 pooled placed | 15593 0x7402ce100..0x7402de100 64 pooled placed | 15593 0x743190000..0x7431d4000 272 | 15593 0x743160000..0x743182000 136 |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15593 0x743030000..0x743052000 136 | 15593 0x742ca0000..0x742ca1000 4 | 15593 0x742cf0000..0x742cf3000 12 | 15591 0x7402ce100..0x7402de100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15591 0x743160000..0x743182000 136 | 15591 0x743190000..0x7431d4000 272 | 15591 0x743030000..0x743052000 136 | 15589 0x7402ce100..0x7402de100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15589 0x743160000..0x743182000 136 | 15589 0x743190000..0x7431d4000 272 | 15589 0x743030000..0x743052000 136 | 15587 0x7402ce100..0x7402de100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15587 0x743160000..0x743182000 136 | 15587 0x743030000..0x743052000 136 | 15587 0x743cb0000..0x743cf4000 272 | 15585 0x7402ce100..0x7402de100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15585 0x743190000..0x7431d4000 272 | 15585 0x74019e100..0x7401ae100 64 pooled placed | 15583 0x7402ce100..0x7402de100 64 pooled placed | 15583 0x743190000..0x7431d4000 272 |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15583 0x743030000..0x743052000 136 | 15583 0x743160000..0x743182000 136 | 15582 0x7406ba100..0x7406ca100 64 pooled placed | 15580 0x7402ce100..0x7402de100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15580 0x743030000..0x743052000 136 | 15580 0x743190000..0x7431d4000 272 | 15580 0x743160000..0x743182000 136 | 15579 0x74019e100..0x7401ae100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15577 0x7402ce100..0x7402de100 64 pooled placed | 15577 0x743380000..0x7433a2000 136 | 15577 0x743160000..0x743182000 136 | 15577 0x743190000..0x7431d4000 272 |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15576 0x7406ba100..0x7406ca100 64 pooled placed | 15574 0x7402ce100..0x7402de100 64 pooled placed | 15574 0x743030000..0x743052000 136 | 15574 0x743190000..0x7431d4000 272 |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15574 0x743160000..0x743182000 136 | 15573 0x74019e100..0x7401ae100 64 pooled placed | 15571 0x7402ce100..0x7402de100 64 pooled placed | 15571 0x743160000..0x743182000 136 |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15571 0x743030000..0x743052000 136 | 15571 0x743190000..0x7431d4000 272 | 15570 0x7406ba100..0x7406ca100 64 pooled placed | 15568 0x7402ce100..0x7402de100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15568 0x743380000..0x7433a2000 136 | 15568 0x743160000..0x743182000 136 | 15568 0x743190000..0x7431d4000 272 | 15567 0x74019e100..0x7401ae100 64 pooled placed |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15565 0x7402ce100..0x7402de100 64 pooled placed | 15565 0x743190000..0x7431d4000 272 | 15565 0x743030000..0x743052000 136 | 15565 0x743160000..0x743182000 136 |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 15564 0x7406ba100..0x7406ca100 64 pooled placed | 15562 0x7402ce100..0x7402de100 64 pooled placed | 15562 0x743030000..0x743052000 136 | 15562 0x743160000..0x743182000 136 |
+2026-12-24 03:24:07.371 Df WindowServer[204:4bd2] (NVMTLDriverXe) NullMoth: fault context: 64 of 478 buffer deaths within the last 256 submits shown (17362 recorded in all)
+2026-12-24 03:24:49.534 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:24:49.534 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:24:49.534 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:24:49.534 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:24:49.559 Df kernel[0:530e] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 0, flags 00000000 (usable 0)
+2026-12-24 03:24:49.559 Df kernel[0:530e] (XeGfxIntelFB) XeGfxIntelFB: power: setPowerState 0, 0 ms after will-change
+2026-12-24 03:24:49.559 Df kernel[0:855] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 0, 0 ms after setPowerState
+2026-12-24 03:29:02.075 Df kernel[0:5378] (XeGfxIntelFB) XeGfxIntelFB: power: will change to 2, flags 00008000 (usable 1)
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 0: FUSE_STATUS=8e380000 PWR_WELL_CTL1=00005405 PWR_WELL_CTL2=0000fc0f DC_STATE_EN=00000000 CDCLK_CTL=00380458 CDCLK_PLL_ENABLE=c000001d
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 6: DSSM=40000000 DBUF_CTL_S0=c040c000 DBUF_CTL_S1=c040c000 DPLL0_ENABLE=00000000 DPLL1_ENABLE=cc000000 DPCLKA_CFGCR0=01e07801
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 12: DPLL0_CFGCR0=018001d4 DPLL0_CFGCR1=00002644 PORT_COMP_DW0_A=80005f29 PHY_MISC_A=23000000 DDI_BUF_CTL_A=80000006 DDI_BUF_CTL_B=00000080
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 18: AUX_CH_CTL_A=2c20023f PP_STATUS=80000008 PP_CONTROL=00000067 PP_ON_DELAYS=00010001 PP_OFF_DELAYS=07d00001 BLC_PWM_CTL=80000000
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 24: BLC_PWM_FREQ=00004b00 BLC_PWM_DUTY=00001a2d TRANS_CLK_SEL_A=10000000 TRANS_DDI_FUNC_CTL_A=8a000106 DP_TP_CTL_A=80000300 DP_TP_STATUS_A=00700000
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 30: TRANS_HTOTAL_A=0a9f09ff TRANS_VTOTAL_A=06c3063f TRANS_CONF_A=c0000000 PIPE_SRCSZ_A=077f04af PLANE_CTL_1_A=94000008 PLANE_STRIDE_1_A=000000a0
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 36: PLANE_SURF_1_A=00000000 PLANE_BUF_1_A=076f0000 CUR_CTL_A=00000000 DE_PIPE_IMR_A=fff9ffff PSR_CTL_A=00100001 GUC_STATUS=00000000
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep up (state 0) 42: RC_CONTROL=00000000 RC_STATE=00000000
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: sleep: up from state 0, slept 0 ms since the way down
+2026-12-24 03:29:02.083 Df kernel[0:5375] (XeGfxIntelFB) XeGfxIntelFB: scaler fix 7 after waking: recovery 40000000 arb 00002a0f, kept
+2026-12-24 03:29:02.083 Df kernel[0:855] (XeGfxIntelFB) XeGfxIntelFB: power: IOGraphics applies pwrs 2, 324 ms after setPowerState
+2026-12-24 03:29:02.083 Df kernel[0:855] (XeGfxIntelFB) XeGfxIntelFB: power: connection cena -> 00000000 value 1
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #8)
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #8)
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:02.089 Df kernel[0:855] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #9)
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #9)
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:02.093 Df kernel[0:414] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:02.094 Df kernel[0:414] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:02.094 Df kernel[0:414] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:02.094 Df kernel[0:414] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:02.094 Df kernel[0:414] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:02.127 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.127 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.127 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.128 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.129 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.129 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.130 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.130 Df kernel[0:52ad] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WallpaperAerialsExtension (pid 786) -> refused errno 1 (#1)
+2026-12-24 03:29:02.131 Df kernel[0:52ad] (XeGfx) xegfx: ioctl 0xc0186473 (nr 0x73) inst 1750 pid 786 -> errno 22
+2026-12-24 03:29:02.131 Df kernel[0:52ad] (XeGfx) xegfx: ioctl 0xc0106446 (nr 0x46) inst 1750 pid 786 -> errno 19
+2026-12-24 03:29:02.132 Df kernel[0:52ad] (XeGfx) xegfx: ioctl 0x80104e42 (nr 0x42) inst 1750 pid 786 -> errno 2
+2026-12-24 03:29:02.132 Df kernel[0:52ad] (XeGfx) xegfx: ioctl 0xc00864c0 (nr 0xc0) inst 1750 pid 786 -> errno 22
+2026-12-24 03:29:02.132 Df kernel[0:52ad] (XeGfx) xegfx: ioctl 0xc0106446 (nr 0x46) inst 1750 pid 786 -> errno 19
+2026-12-24 03:29:02.170 Df kernel[0:52ad] (XeGfx) xegfx: ioctl 0xc010646d (nr 0x6d) inst 1782 pid 786 -> errno 5
+2026-12-24 03:29:02.417 Df kernel[0:540f] (XeGfx) xegfx: ioctl 0x80406469 (nr 0x69) inst 274 pid 795 -> errno 5
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: vk: queue submit -> -4; disabling backend and retaining uncertain in-flight resources
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: vk: device lost in NotificationCenter: queue submit -> VK_ERROR_DEVICE_LOST (-4) after 0 ms, submitted for -[XeMTLCommandBuffer(EventSubmission) nvmtlSubmitAhead], device up 831 s: the GPU channel was already dead when work was queued (an earlier fault or reset; see the fault-context lines above)
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: queue submit failed
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: 94 submits recorded, last sequence 94; 111 deaths recorded (sequence = this process's queue submits; the channel semaphore follows it)
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 94 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 93 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 92 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 91 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 90 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 89 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 88 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 87 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 86 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 85 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 84 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: submit seq 83 cb 0x7f96d403b800: 0 dispatches in all
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96ce86ce00 256x256 fmt 97 placed "rb:surface-pool.18"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d4906600 384x256 fmt 97 placed "rb:surface-pool.17"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d486ec00 512x256 fmt 97 placed "rb:surface-pool.19"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: heap slot 33
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96cd0f9200 512x256 fmt 83 own memory "rb:shared-texture.43"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d28c1000 512x256 fmt 127 own memory "rb:shared-texture.44"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: heap slot 38
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d4897200 256x128 fmt 97 own memory "rb:shared-texture.50"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: heap slot 39
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d4815c00 32x32 fmt 76 own memory "rb:shared-texture.47"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: heap slot 36
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d48af600 256x128 fmt 83 own memory "rb:shared-texture.51"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d4891000 256x128 fmt 127 own memory "rb:shared-texture.52"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d488a200 32x32 fmt 83 own memory "rb:shared-texture.48"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d48a4e00 32x32 fmt 127 own memory "rb:shared-texture.49"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: heap slot 34
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96cd084800 160x128 fmt 44 own memory "rb:shared-texture.40"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: heap slot 32
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96cd0a8a00 160x128 fmt 83 own memory "rb:shared-texture.41"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96cd07c200 160x128 fmt 127 own memory "rb:shared-texture.42"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d18bf200 704x256 fmt 97 placed "rb:surface-pool.8"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 93: image view 0x7f96d28a4c00 384x256 fmt 97 placed "rb:surface-pool.16"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: image view 0x7f96ce871000 256x256 fmt 127 own memory "rb:shared-texture.56"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: image view 0x7f96d48fa200 704x256 fmt 127 own memory "rb:shared-texture.54"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: heap slot 40
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: image view 0x7f96ce86aa00 256x256 fmt 83 own memory "rb:shared-texture.55"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: heap slot 35
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: image view 0x7f96d28d8800 384x256 fmt 83 own memory "rb:shared-texture.45"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: image view 0x7f96d28da000 384x256 fmt 127 own memory "rb:shared-texture.46"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: heap slot 37
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 92: image view 0x7f96d48f3000 704x256 fmt 83 own memory "rb:shared-texture.53"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: heap slot 30
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: image view 0x7f96cf0ade00 512x256 fmt 83 own memory "rb:shared-texture.38"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: image view 0x7f96cf09da00 512x256 fmt 127 own memory "rb:shared-texture.39"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: heap slot 31
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: image view 0x7f96cf037800 160x128 fmt 44 own memory "rb:shared-texture.35"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: heap slot 29
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: image view 0x7f96cf0afa00 160x128 fmt 83 own memory "rb:shared-texture.36"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: image view 0x7f96cf0ad600 160x128 fmt 127 own memory "rb:shared-texture.37"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 88: image view 0x7f96cf043e00 256x256 fmt 97 placed "rb:surface-pool.15"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: heap slot 26
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96d28b0000 704x256 fmt 83 own memory "rb:shared-texture.33"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96d2894e00 704x256 fmt 127 own memory "rb:shared-texture.34"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: heap slot 27
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96cd0fce00 320x128 fmt 97 own memory "rb:shared-texture.30"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: heap slot 28
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96cd05e000 32x32 fmt 76 own memory "rb:shared-texture.27"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: heap slot 25
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96cd0f3400 320x128 fmt 83 own memory "rb:shared-texture.31"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96cd0f4c00 320x128 fmt 127 own memory "rb:shared-texture.32"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: heap slot 24
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96cd07ba00 32x32 fmt 83 own memory "rb:shared-texture.28"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 87: image view 0x7f96cd09ba00 32x32 fmt 127 own memory "rb:shared-texture.29"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cf85c200 384x256 fmt 44 placed "rb:surface-pool.0"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cd0d2000 384x256 fmt 44 placed "rb:surface-pool.12"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96ce887600 512x256 fmt 97 placed "rb:surface-pool.14"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cd0a8a00 512x256 fmt 97 placed "rb:surface-pool.11"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 10
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cf850400 256x256 fmt 97 placed ""
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 11
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d4885600 256x256 fmt 83 own memory "rb:shared-texture.5"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d4899a00 256x256 fmt 127 own memory "rb:shared-texture.6"
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 23
+2026-12-24 03:29:02.418 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d707d000 320x128 fmt 97 own memory "rb:shared-texture.24"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 21
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d28c3800 32x32 fmt 76 own memory "rb:shared-texture.20"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 22
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d7091a00 320x128 fmt 83 own memory "rb:shared-texture.25"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d7093200 320x128 fmt 127 own memory "rb:shared-texture.26"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 17
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d28b1a00 32x32 fmt 83 own memory "rb:shared-texture.18"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d28cba00 32x32 fmt 127 own memory "rb:shared-texture.19"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 7
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d7098400 384x256 fmt 83 own memory "rb:shared-texture.3"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d709a400 384x256 fmt 127 own memory "rb:shared-texture.4"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 14
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d18bb600 512x256 fmt 83 own memory "rb:shared-texture.10"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d18bce00 512x256 fmt 127 own memory "rb:shared-texture.11"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 20
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cf046c00 288x128 fmt 97 own memory "rb:shared-texture.21"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 19
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cf039200 288x128 fmt 83 own memory "rb:shared-texture.22"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cf09c000 288x128 fmt 127 own memory "rb:shared-texture.23"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 16
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d28b0200 704x256 fmt 83 own memory "rb:shared-texture.15"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d28b8a00 704x256 fmt 127 own memory "rb:shared-texture.16"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cd0d9a00 256x256 fmt 97 placed "rb:surface-pool.13"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cf092c00 384x256 fmt 44 placed "rb:surface-pool.10"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d28a9800 512x256 fmt 97 placed "rb:surface-pool.9"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96cc043400 256x256 fmt 44 placed "rb:surface-pool.5"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 18
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d28aea00 32x32 fmt 44 own memory "rb:shared-texture.17"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 15
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d18c0a00 64x64 fmt 97 own memory "rb:shared-texture.12"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d18c2200 64x64 fmt 83 own memory "rb:shared-texture.13"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d18c3a00 64x64 fmt 127 own memory "rb:shared-texture.14"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 13
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d1868200 192x128 fmt 44 own memory "rb:shared-texture.7"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: heap slot 12
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d185f000 192x128 fmt 83 own memory "rb:shared-texture.8"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d4894200 256x256 fmt 44 placed "rb:surface-pool.4"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d187a400 192x128 fmt 127 own memory "rb:shared-texture.9"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d500c800 384x256 fmt 97 placed "rb:surface-pool.1"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 86: image view 0x7f96d3856600 384x256 fmt 97 placed "rb:surface-pool.6"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 56: image view 0x7f96d4873800 256x256 fmt 44 placed "rb:surface-pool.2"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 56: heap slot 9
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 56: image view 0x7f96cf839400 32x32 fmt 44 own memory "rb:shared-texture.0"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 56: heap slot 6
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 56: image view 0x7f96cf810200 32x32 fmt 83 own memory "rb:shared-texture.1"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 56: image view 0x7f96cf875a00 32x32 fmt 127 own memory "rb:shared-texture.2"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: died at seq 56: image view 0x7f96d2870400 256x256 fmt 44 placed "rb:surface-pool.3"
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: 111 deaths within the last 256 submits, 0 dispatches bound a dead image
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 93 0x742280000..0x742300000 512 | 93 0x7421c0000..0x742280000 768 | 93 0x742600000..0x742700000 1024 | 93 0x740000500..0x740010500 64 pooled placed |
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 93 0x742400000..0x742560000 1408 | 93 0x742080000..0x742140000 768 | 88 0x740000500..0x740010500 64 pooled placed | 88 0x742700000..0x742780000 512 |
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 87 0x7400f9600..0x740109600 64 pooled placed | 86 0x742010000..0x742070000 384 | 86 0x742360000..0x7423c0000 384 | 86 0x742a00000..0x742b00000 1024 |
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 86 0x742800000..0x742900000 1024 | 86 0x740000500..0x740080500 512 pooled placed | 86 0x740081500..0x740091500 64 pooled placed | 86 0x7400f9600..0x740109600 64 pooled placed |
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 86 0x742560000..0x7425e0000 512 | 86 0x742300000..0x742360000 384 | 86 0x742600000..0x742700000 1024 | 86 0x742200000..0x742240000 256 |
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 86 0x7421c0000..0x742200000 256 | 86 0x742080000..0x742140000 768 | 86 0x742240000..0x742300000 768 | 56 0x742140000..0x742180000 256 |
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: dead buffers (seq GPU lo..hi KB): 56 0x742180000..0x7421c0000 256 |
+2026-12-24 03:29:02.419 Df NotificationCenter[795:540f] (NVMTLDriverXe) NullMoth: fault context: 25 of 25 buffer deaths within the last 256 submits shown (25 recorded in all)
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #10)
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #10)
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:02.980 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:02.987 Df kernel[0:5489] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:02.987 Df kernel[0:5489] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:02.988 Df kernel[0:5489] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 03:29:02.989 Df kernel[0:5489] (XeGfxAGDC) NVRM-agdc: AGDC scan: framebuffer id 0x100000699 has no IOFBDependentIndex number: left out [1/8]
+2026-12-24 03:29:02.989 Df kernel[0:5489] (XeGfxAGDC) NVRM-agdc: AGDC: slot table n=0 (left out: noidx 1 range 0 dup 0 gpu 0 hole 0) (1 framebuffer node(s) seen)
+2026-12-24 03:29:03.014 Df kernel[0:5489] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:03.014 Df kernel[0:5489] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:03.014 Df kernel[0:5489] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:03.014 Df kernel[0:5489] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:03.021 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.021 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.021 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.021 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.023 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.023 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.024 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.024 Df kernel[0:5489] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4266) -> refused errno 1 (#1)
+2026-12-24 03:29:03.084 Df WindowServer[4266:5489] (NVMTLDriverXe) NullMoth: vk: vkCreateDevice -> -3
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: NVResource::rebuildPagingBuffer -- nothing to rebuild until there are page tables (rung 5)
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:03.085 Df kernel[0:5489] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #11)
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #11)
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:13.311 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:13.314 Df kernel[0:5822] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:13.314 Df kernel[0:5822] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:13.314 Df kernel[0:5822] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 03:29:13.314 Df kernel[0:5822] (XeGfxAGDC) NVRM-agdc: AGDC scan: framebuffer id 0x100000699 has no IOFBDependentIndex number: left out [1/8]
+2026-12-24 03:29:13.314 Df kernel[0:5822] (XeGfxAGDC) NVRM-agdc: AGDC: slot table n=0 (left out: noidx 1 range 0 dup 0 gpu 0 hole 0) (1 framebuffer node(s) seen)
+2026-12-24 03:29:13.324 Df kernel[0:5822] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:13.324 Df kernel[0:5822] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:13.324 Df kernel[0:5822] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:13.324 Df kernel[0:5822] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:13.327 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.327 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.328 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.328 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.328 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.328 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.328 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.328 Df kernel[0:5822] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4322) -> refused errno 1 (#1)
+2026-12-24 03:29:13.338 Df WindowServer[4322:5822] (NVMTLDriverXe) NullMoth: vk: vkCreateDevice -> -3
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: NVResource::rebuildPagingBuffer -- nothing to rebuild until there are page tables (rung 5)
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:13.339 Df kernel[0:5822] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxIntelFB) XeGfxIntelFB: power: connection enab -> 00000000 value 1
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #12)
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #12)
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:23.565 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:23.568 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:23.568 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:23.568 Df kernel[0:58d5] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 03:29:23.568 Df kernel[0:58d5] (XeGfxAGDC) NVRM-agdc: AGDC scan: framebuffer id 0x100000699 has no IOFBDependentIndex number: left out [1/8]
+2026-12-24 03:29:23.568 Df kernel[0:58d5] (XeGfxAGDC) NVRM-agdc: AGDC: slot table n=0 (left out: noidx 1 range 0 dup 0 gpu 0 hole 0) (1 framebuffer node(s) seen)
+2026-12-24 03:29:23.578 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:23.578 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:23.578 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:23.578 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:23.581 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.581 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.582 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.582 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.582 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.582 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.582 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.582 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4371) -> refused errno 1 (#1)
+2026-12-24 03:29:23.593 Df WindowServer[4371:58d5] (NVMTLDriverXe) NullMoth: vk: vkCreateDevice -> -3
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: NVResource::rebuildPagingBuffer -- nothing to rebuild until there are page tables (rung 5)
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:23.593 Df kernel[0:58d5] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #13)
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #13)
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:33.812 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:33.815 Df kernel[0:5985] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:33.815 Df kernel[0:5985] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:33.815 Df kernel[0:5985] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 03:29:33.815 Df kernel[0:5985] (XeGfxAGDC) NVRM-agdc: AGDC scan: framebuffer id 0x100000699 has no IOFBDependentIndex number: left out [1/8]
+2026-12-24 03:29:33.815 Df kernel[0:5985] (XeGfxAGDC) NVRM-agdc: AGDC: slot table n=0 (left out: noidx 1 range 0 dup 0 gpu 0 hole 0) (1 framebuffer node(s) seen)
+2026-12-24 03:29:33.824 Df kernel[0:5985] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:33.824 Df kernel[0:5985] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:33.825 Df kernel[0:5985] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:33.825 Df kernel[0:5985] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:33.828 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.828 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.828 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.828 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.829 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.829 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.829 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.829 Df kernel[0:5985] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4415) -> refused errno 1 (#1)
+2026-12-24 03:29:33.839 Df WindowServer[4415:5985] (NVMTLDriverXe) NullMoth: vk: vkCreateDevice -> -3
+2026-12-24 03:29:33.839 Df kernel[0:5985] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: NVResource::rebuildPagingBuffer -- nothing to rebuild until there are page tables (rung 5)
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:33.840 Df kernel[0:5985] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #14)
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #14)
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:44.058 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:44.061 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:44.061 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:44.061 Df kernel[0:5a23] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 03:29:44.062 Df kernel[0:5a23] (XeGfxAGDC) NVRM-agdc: AGDC scan: framebuffer id 0x100000699 has no IOFBDependentIndex number: left out [1/8]
+2026-12-24 03:29:44.062 Df kernel[0:5a23] (XeGfxAGDC) NVRM-agdc: AGDC: slot table n=0 (left out: noidx 1 range 0 dup 0 gpu 0 hole 0) (1 framebuffer node(s) seen)
+2026-12-24 03:29:44.071 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:44.071 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:44.071 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:44.071 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:44.075 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.075 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.075 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.075 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.076 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.076 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.076 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.076 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4455) -> refused errno 1 (#1)
+2026-12-24 03:29:44.086 Df WindowServer[4455:5a23] (NVMTLDriverXe) NullMoth: vk: vkCreateDevice -> -3
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: NVResource::rebuildPagingBuffer -- nothing to rebuild until there are page tables (rung 5)
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.086 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.087 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.087 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.087 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.087 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.087 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:44.087 Df kernel[0:5a23] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVVidMemory::deallocPhysical(<private>): SCANOUT -- not ours to free, only forgetting it
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: DM displayModeWillChange
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: DM displayModeDidChange -> true
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #15)
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: enableAccelerator() from displayModeDidChange (call #15)
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVDisplayPipe::initFramebufferResource(head 4, index 0, res <private>) -> vidmem <private> over the LIVE SCANOUT phys 0x4000000000 1920 x 1200 pitch 10240 (16384128 bytes)
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newMemoryMap -> <private>
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:54.309 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVVidMemory::allocPhysical(<private>): SCANOUT phys 0x4000000000 (16384128 bytes) -- already backed, nothing allocated
+2026-12-24 03:29:54.311 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:54.311 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: new2DContext -> <private>
+2026-12-24 03:29:54.311 Df kernel[0:5acc] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 00000000 (state 0)
+2026-12-24 03:29:54.312 Df kernel[0:5acc] (XeGfxAGDC) NVRM-agdc: AGDC scan: framebuffer id 0x100000699 has no IOFBDependentIndex number: left out [1/8]
+2026-12-24 03:29:54.312 Df kernel[0:5acc] (XeGfxAGDC) NVRM-agdc: AGDC: slot table n=0 (left out: noidx 1 range 0 dup 0 gpu 0 hole 0) (1 framebuffer node(s) seen)
+2026-12-24 03:29:54.321 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:54.321 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: getStampMemory(<private>) -> descriptor <private> (4096 stamps, 16 KB)
+2026-12-24 03:29:54.321 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:54.321 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: createUserGPUTask -> <private> init=1
+2026-12-24 03:29:54.325 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.325 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.325 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.325 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.326 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.326 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.326 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.326 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: nodeless DRM open of /dev/dri/card0 for WindowServer (pid 4495) -> refused errno 1 (#1)
+2026-12-24 03:29:54.336 Df WindowServer[4495:5acc] (NVMTLDriverXe) NullMoth: vk: vkCreateDevice -> -3
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxIntelFB) XeGfxIntelFB: power: WindowServer WSAA 80000013 (state 3)
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVSurface::getDirtyBufferBitsFromPrivateModeBits(0x24)
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVSurface::shapeSurface(mode 0x1, 8192 x 4320) smode 0x24 bpp 4 pitch 32768 size 141557760 -> 1 present, 1 shaped
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: NVResource::rebuildPagingBuffer -- nothing to rebuild until there are page tables (rung 5)
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
+2026-12-24 03:29:54.336 Df kernel[0:5acc] (XeGfxAccel) NMXAccel: newSurface -> <private>
