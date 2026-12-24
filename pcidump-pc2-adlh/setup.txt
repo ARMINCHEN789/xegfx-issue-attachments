@@ -1,0 +1,1 @@
+boot: internal ESP with -s0ixpcidump; xefb_power=229376 re-set at runtime after reboot; AC
