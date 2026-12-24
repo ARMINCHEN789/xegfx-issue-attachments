@@ -1,0 +1,18 @@
+2026-12-24 22:37:04 +0800 Assertions          	PID 0(kernel_task) Released Idle Sleep Preventer "IODisplayWrangler"  id:0x0x0 [System: DeclUser kDisp]          
+2026-12-24 22:37:04 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:00  id:0x0xd00008320 [System: DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 22:37:20 +0800 Assertions          	PID 111(powerd) TimedOut InternalPreventSleep "com.apple.powermanagement.darkwakelinger" 00:00:16  id:0x0xd00008320 [System: DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 22:37:20 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=210':TCPKeepAlive=disabled Using AC (Charge:100%) 371 secs  
+2026-12-24 22:37:22 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-25 00:37:20 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7242 wakeAt=2026-12-25 00:38:04] [*process=powerd request=UserWake deltaSecs=88 wakeAt=2026-12-24 22:38:50 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 22:37:22 +0800 PM Client Acks      	Delays to Sleep notifications: [com.apple.bluetooth.sleep is slow(542 ms)] [com.apple.apsd is slow(1512 ms)]           
+2026-12-24 22:43:30 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "com.apple.powermanagement.wakeschedule" 00:00:00  id:0x0xd00008333 [System: DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 22:43:30 +0800 Assertions          	PID 239(mDNSResponder) Created MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008338 [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-24 22:43:30 +0800 Assertions          	PID 239(mDNSResponder) Released MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008338 [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-24 22:43:31 +0800 Assertions          	Summary- [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp] Using AC(Charge: 100)          
+2026-12-24 22:43:31 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB RTC/User Using AC (Charge:100%)           
+2026-12-24 22:43:31 +0800 WakeTime            	WakeTime: 1.335 sec                                                        	          
+2026-12-24 22:43:31 +0800 Kernel Client Acks  	Delays to Sleep notifications: [XeGfxIntelFramebuffer driver is slow(msg: SetState to 1)(2015 ms)] [NVRM driver is slow(msg: SetState to 0)(4808 ms)] 
+2026-12-24 22:43:31 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1005 ms)] [NVRM driver is slow(msg: SetState to 1)(1206 ms)]           
+2026-12-24 22:43:31 +0800 Assertions          	PID 111(powerd) Created InternalPreventSleep "com.apple.powermanagement.acwakelinger" 00:00:00  id:0x0xd00008339 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 22:43:35 +0800 Assertions          	PID 111(powerd) TimedOut InternalPreventSleep "com.apple.powermanagement.wakeschedule" 00:00:05  id:0x0xd00008333 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-24 22:43:41 +0800 Assertions          	PID 210(loginwindow) Created UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x90000836c [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-24 22:43:41 +0800 Assertions          	PID 210(loginwindow) Released UserIsActive "Loginwindow User Activity" 00:00:00  id:0x0x90000836c [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          

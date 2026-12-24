@@ -1,0 +1,1 @@
+sysctl debug.xefb_power: 229376 (set at runtime, AC)
