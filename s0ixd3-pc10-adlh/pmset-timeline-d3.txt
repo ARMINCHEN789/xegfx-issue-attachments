@@ -1,0 +1,28 @@
+2026-12-24 22:37:20 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=210':TCPKeepAlive=disabled Using AC (Charge:100%) 371 secs  
+2026-12-24 22:37:22 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-25 00:37:20 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7242 wakeAt=2026-12-25 00:38:04] [*process=powerd request=UserWake deltaSecs=88 wakeAt=2026-12-24 22:38:50 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 22:43:31 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB RTC/User Using AC (Charge:100%)           
+2026-12-24 22:43:31 +0800 HibernateStats      	hibmode=0 standbydelaylow=10800 standbydelayhigh=86400                     	          17        	
+2026-12-24 22:43:31 +0800 WakeTime            	WakeTime: 1.335 sec                                                        	          
+2026-12-24 22:43:31 +0800 Kernel Client Acks  	Delays to Sleep notifications: [XeGfxIntelFramebuffer driver is slow(msg: SetState to 1)(2015 ms)] [NVRM driver is slow(msg: SetState to 0)(4808 ms)] 
+2026-12-24 22:43:31 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1005 ms)] [NVRM driver is slow(msg: SetState to 1)(1206 ms)]           
+2026-12-24 22:57:28 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:100%) 401 secs  
+2026-12-24 22:57:29 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7199 wakeAt=2026-12-25 00:57:28 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7246 wakeAt=2026-12-25 00:58:15] [*process=powerd request=UserWake deltaSecs=263 wakeAt=2026-12-24 23:01:53 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 23:04:09 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB RTC/User Using AC (Charge:100%) 418 secs  
+2026-12-24 23:04:09 +0800 HibernateStats      	hibmode=0 standbydelaylow=10800 standbydelayhigh=86400                     	          18        	
+2026-12-24 23:04:09 +0800 WakeTime            	WakeTime: 1.159 sec                                                        	          
+2026-12-24 23:04:09 +0800 Kernel Client Acks  	Delays to Sleep notifications: [NVRM driver is slow(msg: SetState to 0)(4562 ms)] 
+2026-12-24 23:04:09 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1005 ms)] [NVRM driver is slow(msg: SetState to 1)(1052 ms)]           
+2026-12-24 23:11:07 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:100%) 76 secs   
+2026-12-24 23:11:08 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7199 wakeAt=2026-12-25 01:11:07 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7244 wakeAt=2026-12-25 01:11:52] [*process=powerd request=UserWake deltaSecs=180 wakeAt=2026-12-24 23:14:08 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 23:12:23 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:100%)           
+2026-12-24 23:12:23 +0800 HibernateStats      	hibmode=0 standbydelaylow=10800 standbydelayhigh=86400                     	          19        	
+2026-12-24 23:12:23 +0800 WakeTime            	WakeTime: 1.177 sec                                                        	          
+2026-12-24 23:12:23 +0800 Kernel Client Acks  	Delays to Sleep notifications: [NVRM driver is slow(msg: SetState to 0)(4479 ms)] 
+2026-12-24 23:12:23 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1004 ms)] [NVRM driver is slow(msg: SetState to 1)(1048 ms)]           
+2026-12-24 23:24:56 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:100%) 385 secs  
+2026-12-24 23:24:57 +0800 Wake Requests       	[process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-25 01:24:56 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7243 wakeAt=2026-12-25 01:25:41] [*process=powerd request=UserWake deltaSecs=86 wakeAt=2026-12-24 23:26:24 info="com.apple.alarm.user-invisible-GaugingMitigationActions,98"]           
+2026-12-24 23:31:21 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB RTC/User Using AC (Charge:100%)           
+2026-12-24 23:31:21 +0800 HibernateStats      	hibmode=0 standbydelaylow=10800 standbydelayhigh=86400                     	          20        	
+2026-12-24 23:31:21 +0800 WakeTime            	WakeTime: 1.133 sec                                                        	          
+2026-12-24 23:31:21 +0800 Kernel Client Acks  	Delays to Sleep notifications: [NVRM driver is slow(msg: SetState to 0)(4435 ms)] 
+2026-12-24 23:31:21 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1004 ms)] [NVRM driver is slow(msg: SetState to 1)(1032 ms)]           
