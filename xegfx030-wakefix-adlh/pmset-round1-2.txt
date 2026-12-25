@@ -1,0 +1,14 @@
+2026-12-25 13:26:44 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:84%) 195 secs  
+2026-12-25 13:26:46 +0800 Wake Requests       	[*process=mDNSResponder request=Maintenance deltaSecs=7198 wakeAt=2026-12-25 15:26:44 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7244 wakeAt=2026-12-25 15:27:30] [process=powerd request=UserWake deltaSecs=25094 wakeAt=2026-12-25 20:25:00 info="com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer,517"]           
+2026-12-25 13:29:58 +0800 Assertions          	PID 245(mDNSResponder) Created MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008306 [System: DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-25 13:29:58 +0800 Assertions          	PID 245(mDNSResponder) Released MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008306 [System: PrevIdle DeclUser BGTask kDisp]          
+2026-12-25 13:29:59 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to XDCI/HID Activity Using AC (Charge:84%) 175 secs  
+2026-12-25 13:29:59 +0800 WakeTime            	WakeTime: 1.139 sec                                                        	          
+2026-12-25 13:29:59 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1005 ms)] [NVRM driver is slow(msg: SetState to 1)(1046 ms)]           
+2026-12-25 13:32:54 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:84%) 440 secs  
+2026-12-25 13:32:56 +0800 Wake Requests       	[*process=mDNSResponder request=Maintenance deltaSecs=7199 wakeAt=2026-12-25 15:32:54 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7244 wakeAt=2026-12-25 15:33:39] [process=powerd request=UserWake deltaSecs=24724 wakeAt=2026-12-25 20:25:00 info="com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer,517"]           
+2026-12-25 13:40:13 +0800 Assertions          	PID 245(mDNSResponder) Created MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008363 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]          
+2026-12-25 13:40:13 +0800 Assertions          	PID 245(mDNSResponder) Released MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd00008363 [System: PrevIdle DeclUser BGTask kDisp]          
+2026-12-25 13:40:14 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:84%)           
+2026-12-25 13:40:14 +0800 WakeTime            	WakeTime: 1.166 sec                                                        	          
+2026-12-25 13:40:14 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1004 ms)] [NVRM driver is slow(msg: SetState to 1)(1060 ms)]           

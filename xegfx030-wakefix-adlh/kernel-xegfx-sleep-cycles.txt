@@ -1,0 +1,4 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-25 13:29:58.291 Df kernel[0:6380] (XeGfx) xegfx: sleep: GPU down in 46 ms, up in 18 ms (answered after 0), 0 of 155 GGTT ranges written back, result 0
+2026-12-25 13:40:13.112 Df kernel[0:7dbd] (XeGfx) xegfx: sleep: GPU down in 9 ms, up in 20 ms (answered after 0), 0 of 153 GGTT ranges written back, result 0
+2026-12-25 13:55:45.105 Df kernel[0:5ace] (XeGfx) xegfx: sleep: GPU down in 10 ms, up in 19 ms (answered after 0), 0 of 148 GGTT ranges written back, result 0
