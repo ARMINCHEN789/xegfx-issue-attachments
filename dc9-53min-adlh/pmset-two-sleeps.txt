@@ -1,0 +1,11 @@
+2026-12-25 15:06:00 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 15:24:04 +0800 Notification        	Display is turned off                                                      	          
+2026-12-25 15:24:33 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:70%) 962 secs  
+2026-12-25 15:40:34 +0800 Notification        	Display is turned on                                                       	          
+2026-12-25 15:40:35 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to XDCI/UserActivity Assertion Using AC (Charge:70%) 949 secs  
+2026-12-25 15:40:35 +0800 WakeTime            	WakeTime: 1.181 sec                                                        	          
+2026-12-25 15:55:57 +0800 Notification        	Display is turned off                                                      	          
+2026-12-25 15:56:24 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:83%) 3216 secs 
+2026-12-25 16:49:59 +0800 Notification        	Display is turned on                                                       	          
+2026-12-25 16:50:00 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:83%)           
+2026-12-25 16:50:00 +0800 WakeTime            	WakeTime: 1.191 sec                                                        	          
