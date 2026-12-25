@@ -1,0 +1,55 @@
+Sleep Wake failure in EFI
+
+Failure code:: 0x00000000 0x0000001f
+
+Please IGNORE the below stackshot
+
+================================================================
+Date/Time:        2026-12-25 10:24:34.474 +0800
+OS Version:       ??? ??? (Build 25G342)
+Architecture:     x86_64
+Report Version:   72
+Incident Identifier: 9C2F9AF5-3BA3-4B5D-8F83-96F495A46349
+
+Data Source:      Stackshots
+Shared Cache:     5A3DA575-F02E-33DC-9B14-F663050011E6 slid base address 0x7ff816868000, slide 0x16868000 (System Primary)
+Shared Cache:     5D6926A6-64F3-3F5D-809A-60357C1FDBB6 slid base address 0x7ff832b12000, slide 0x32b12000 (DriverKit)
+
+Event:            Sleep Wake Failure
+Duration:         <0.001s
+Steps:            1
+
+Boot args:        -lilubetaall -btleadv -allow3d -disablegfxfirmware -ibtcompatbeta ctrsmt=full revpatch=sbvmm,cpuname amfi_get_out_of_my_way=0x1 amfi=0x80 smcbeta -no_compat_check gfxrst=4 -nvrmnoflip darkwake=0 keepsyms=1 nvfb=1 nvaccel=1 nvfbheads=4 -nvkmsnosmooth nvrtd3=1 nvrmaspm=1 ipc_control_port_options=0 nvrmacpibl=1 nvfbhidpi=1 -xegfxteste xegfxboot=1 -xefbsleep -s0ixacnortc nmxaudio=2 -s0ixd3
+
+Time Awake Since Boot: 17s
+
+Models:           UNKNOWN
+
+
+
+Process:          swd [482]
+Shared Cache:     5A3DA575-F02E-33DC-9B14-F663050011E6 slid base address 0x7ff816868000, slide 0x16868000 (System Primary)
+Architecture:     x86_64
+Memory Limit:     15MB
+Jetsam Priority:  40
+Footprint:        648 KB
+Time Since Fork:  0s
+Num samples:      1 (1)
+Num threads:      1
+
+  Thread 0xc57    1 sample (1)    priority 4 (base 4)
+  <thread QoS background (requested background), jetsam priority 40 (requested 40, assertion 0), process memory limit 15MB, thread darwinbg, process darwinbg, IO tier 2>
+  1  start + 3240 (dyld + 78296) [0x7ff8193111d8] 1
+    1  ??? [0x1028d2e6a] 1
+      1  ??? [0x1028d2bfa] 1
+        1  __stack_snapshot_with_config + 10 (libsystem_kernel.dylib + 47682) [0x7ff8196bda42] 1
+         *1  ??? [0xffffff80002ebdb6] 1
+           *1  ??? [0xffffff8000a110a9] 1
+             *1  ??? [0xffffff80008e893f] 1
+               *1  ??? [0xffffff8000314dee] 1
+                 *1  ??? [0xffffff8000313d40] 1
+                   *1  ??? [0xffffff8000359437] (running) 1
+
+  Binary Images:
+        0x7ff8192fe000 -     0x7ff8193aa84f  dyld (1387.2)                                <22CC4F6A-197F-37C2-BBFD-3B5E8229E756>  /usr/lib/dyld
+        0x7ff8196b2000 -     0x7ff8196f05cf  libsystem_kernel.dylib (12377.161.15.701.48) <A6D8C216-4F74-3793-BD68-0156D505DE47>  /usr/lib/system/libsystem_kernel.dylib

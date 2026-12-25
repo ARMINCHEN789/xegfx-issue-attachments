@@ -1,0 +1,2 @@
+      "Last halt C-state percent" = {"CC7 (boot core)"=99,"CC6 (boot core)"=0,"PC8"=0,"PC10"=0,"PC6"=0,"PC9"=0,"PC2"=99}
+      "Last C-state percent" = {"PC10"=0,"PC8"=0,"PC2"=99,"PC6"=0,"PC9"=0}
