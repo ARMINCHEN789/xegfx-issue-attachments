@@ -1,0 +1,135 @@
+xegfx: vm: no contiguous search in the frame, pool 64 MB
+xegfx: vm: vmap selftest 0 (3+1+5 pages, entered 9/9: 1 1 1 1 1 1 1 1 1)
+xegfx: iGPU 8086:46a6 stolen base 0x70800000 size 64 MiB
+xegfx: no IOMMU, DMA addresses are physical
+xegfx: newbus root0 state 30 driver root
+xegfx: newbus   pcib0 state 30 driver pcib
+xegfx: newbus     pci0 state 30 driver pci
+xegfx: newbus       hostb0 state 30 driver hostb pci 8086:4641 class 060000
+xegfx: newbus       vgapci0 state 30 driver vgapci pci 8086:46a6 class 030000
+xegfx: newbus         drmn0 state 10 driver -
+xegfx: newbus       ? state 10 driver - pci 8086:5182 class 060100
+xegfx: devclass root:
+xegfx: devclass pcib:
+xegfx: devclass pci:
+xegfx: devclass hostb:
+xegfx: devclass vgapci:
+xegfx: devclass drmn:
+<6>[drm] Got Intel graphics stolen memory base 0x70800000, size 0x4000000
+drmn0: [drm] xegfx: display left alone (compat.linuxkpi.i915_xegfx_no_display)
+drmn0: [drm] xegfx: stolen allocator starts at 0xfa0000, after the boot framebuffer
+drmn0: successfully loaded firmware image 'i915/adlp_guc_70.bin'
+drmn0: successfully loaded firmware image 'i915/tgl_huc.bin'
+drmn0: [drm] xegfx: boot framebuffer GGTT 0x0+0xfa0000 kept: 0
+drmn0: [drm] GT0: GuC firmware i915/adlp_guc_70.bin version 70.49.5
+drmn0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+drmn0: [drm] GT0: HuC: authenticated for all workloads
+drmn0: [drm] GT0: GUC: submission enabled
+drmn0: [drm] GT0: GUC: SLPC enabled
+drmn0: [drm] GT0: GUC: RC enabled
+<6>[drm] Initialized i915 1.6.0 for drmn0 on minor 0
+XeGfx: ran 59 sysinit_set entries
+xegfx: newbus root0 state 30 driver root
+xegfx: newbus   pcib0 state 30 driver pcib
+xegfx: newbus     pci0 state 30 driver pci
+xegfx: newbus       hostb0 state 30 driver hostb pci 8086:4641 class 060000
+xegfx: newbus       vgapci0 state 30 driver vgapci pci 8086:46a6 class 030000
+xegfx: newbus         drmn0 state 30 driver drmn
+xegfx: newbus           drm128 state 10 driver -
+xegfx: newbus           drm0 state 10 driver -
+xegfx: newbus       ? state 10 driver - pci 8086:5182 class 060100
+xegfx: devclass root:
+xegfx: devclass pcib:
+xegfx: devclass pci:
+xegfx: devclass hostb:
+xegfx: devclass vgapci: drmn
+xegfx: devclass drmn:
+xegfx: devclass misc:
+xegfx: devclass drm:
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 21 pid 204 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 21 pid 204 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 21 pid 204 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 58 pid 130 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 58 pid 130 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 58 pid 130 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 95 pid 591 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 95 pid 591 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 95 pid 591 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 136 pid 551 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 136 pid 551 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 136 pid 551 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 177 pid 624 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 177 pid 624 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 177 pid 624 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 219 pid 548 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 219 pid 548 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 219 pid 548 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 255 pid 664 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 255 pid 664 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 255 pid 664 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 291 pid 210 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 291 pid 210 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 291 pid 210 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 332 pid 670 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 332 pid 670 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 332 pid 670 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 368 pid 689 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 368 pid 689 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 368 pid 689 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 399 pid 659 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 399 pid 659 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 399 pid 659 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 435 pid 696 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 435 pid 696 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 435 pid 696 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 471 pid 693 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 471 pid 693 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 471 pid 693 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 521 pid 708 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 521 pid 708 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 521 pid 708 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 584 pid 623 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 584 pid 623 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 584 pid 623 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 638 pid 719 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 638 pid 719 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 638 pid 719 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 761 pid 623 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 761 pid 623 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 761 pid 623 -> errno 19
+RPM raw-wakeref not held
+RPM wakelock ref not held during HW access
+drmn0: [drm] GT0: GuC firmware i915/adlp_guc_70.bin version 70.49.5
+drmn0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+drmn0: [drm] GT0: HuC: authenticated for all workloads
+drmn0: [drm] GT0: GUC: submission enabled
+drmn0: [drm] GT0: GUC: SLPC enabled
+drmn0: [drm] GT0: GUC: RC enabled
+xegfx: sleep: GPU down in 9 ms, up in 18 ms (answered after 0), 0 of 131 GGTT ranges written back, result 0
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 1993 pid 623 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 1993 pid 623 -> errno 2
+xegfx: ioctl 0xc00864c0 (nr 0xc0) inst 1993 pid 623 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 1993 pid 623 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 2040 pid 689 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 2040 pid 689 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 2040 pid 689 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 2073 pid 689 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 2073 pid 689 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 2073 pid 689 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 2108 pid 689 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 2108 pid 689 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 2108 pid 689 -> errno 19
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 2142 pid 689 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 2142 pid 689 -> errno 2
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 2142 pid 689 -> errno 19
+drmn0: [drm] GT0: GuC firmware i915/adlp_guc_70.bin version 70.49.5
+drmn0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+drmn0: [drm] GT0: HuC: authenticated for all workloads
+drmn0: [drm] GT0: GUC: submission enabled
+drmn0: [drm] GT0: GUC: SLPC enabled
+drmn0: [drm] GT0: GUC: RC enabled
+xegfx: sleep: GPU down in 9 ms, up in 19 ms (answered after 0), 0 of 159 GGTT ranges written back, result 0
+xegfx: ioctl 0xc0186473 (nr 0x73) inst 2612 pid 623 -> errno 22
+xegfx: ioctl 0x80104e42 (nr 0x42) inst 2612 pid 623 -> errno 2
+xegfx: ioctl 0xc00864c0 (nr 0xc0) inst 2612 pid 623 -> errno 22
+xegfx: ioctl 0xc0106446 (nr 0x46) inst 2612 pid 623 -> errno 19

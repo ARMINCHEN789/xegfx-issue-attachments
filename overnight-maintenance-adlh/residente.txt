@@ -1,0 +1,19 @@
++-o XeGfxResident  <class XeGfxResident, id 0x100000696, registered, matched, active, busy 0 (0 ms), retain 10>
+    {
+      "IOClass" = "XeGfxResident"
+      "CFBundleIdentifier" = "org.watchthelight.XeGfx"
+      "IOProviderClass" = "IOResources"
+      "XeGfxGt" = {"wedged"=0,"guc-fw-status"=10,"render-minor"=128,"result"=1,"huc-fw-status"=10,"gts"=1,"guc-version"=4600069,"guc-submission"=1,"gtawake-gts"=0,"engines"=5,"gsc-fw-status"=18446744073709551615}
+      "XeGfxExec" = {"bcs0-ns"=130409,"vcs0-err"=0,"done"=5,"vecs0-ns"=175866,"vcs1-ns"=191808,"vcs0-ns"=115014,"irqs"=7,"rcs0-ns"=208520,"vcs1-err"=0,"bcs0-err"=0,"vecs0-err"=0,"result"=1,"engines"=5,"rcs0-err"=0}
+      "IOResourceMatch" = "XeGfxArm"
+      "IOProbeScore" = 0
+      "XeGfxStore" = {"result"=1,"vcs0-got"=1483145730,"vcs0-err"=0,"vecs0-got"=1483146243,"vcs1-got"=1483145986,"bcs0-got"=1483145473,"vcs1-err"=0,"bcs0-err"=0,"rcs0-got"=1483145216,"vecs0-err"=0,"ok"=5,"engines"=5,"rcs0-err"=0}
+      "IOMatchCategory" = "XeGfxArmed"
+      "IOPersonalityPublisher" = "org.watchthelight.XeGfx"
+      "XeGfxProbe" = {"plane-surf-1-a"=0,"pipe-a-lit"=1,"pipe-frmcount-a"=2325,"tco-ctl"=257,"tco2-sts"=0,"bar2-size"=268435456,"tco1-cnt"=6144,"gmd-id-graphics"=0,"tco2-cnt"=8,"revision"=12,"subsystem"=444338243,"bar0-base"=275247005696,"boot-fb-size"=16384000,"transconf-a"=18446744072635809792,"bar2-base"=274877906944,"dsm-base-lo"=1887436801,"device-id"=18086,"plane-size-1-a"=104794623,"ggtt-pte-surf"=1887436801,"tco-base"=1024,"tco-rld"=4,"dsm-base-hi"=0,"tco-tmr"=4,"command"=7,"ggc"=705,"gmd-id-display"=0,"pcode-stolen-access"=0,"plane-stride-1-a"=160,"tco1-sts"=0,"result"=1,"plane-ctl-1-a"=18446744071897612296,"bar0-size"=16777216}
+      "CFBundleIdentifierKernel" = "org.watchthelight.XeGfx"
+      "XeGfxStage" = 7
+      "XeGfxPost" = {"ggtt-pte-surf"=1887436801,"result"=1,"frmcount-delta"=16,"plane-surf-1-a"=0}
+    }
+    
+

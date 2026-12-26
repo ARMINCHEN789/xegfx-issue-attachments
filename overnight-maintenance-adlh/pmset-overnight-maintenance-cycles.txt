@@ -1,0 +1,95 @@
+2026-12-25 03:30:50 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:100%) 3 secs    
+2026-12-25 03:30:53 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to PWRB/UserActivity Assertion Using AC (Charge:100%) 45 secs   
+2026-12-25 03:31:38 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:100%) 1 secs    
+2026-12-25 03:31:39 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to PWRB/UserActivity Assertion Using AC (Charge:100%) 45 secs   
+2026-12-25 03:32:24 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:100%)           
+2026-12-25 10:24:21 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 10:24:21 +0800 Failure             	Failure during sleep: 0x0000001F : EFI/Bootrom Failure after last point of entry to sleep	          
+2026-12-25 12:11:41 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 12:37:50 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:100%) 119 secs  
+2026-12-25 12:39:49 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:100%) 76 secs   
+2026-12-25 12:39:49 +0800 WakeTime            	WakeTime: 1.123 sec                                                        	          
+2026-12-25 12:41:05 +0800 Sleep               	Entering Sleep state due to 'Clamshell Sleep':TCPKeepAlive=disabled Using Batt (Charge:100%) 49 secs   
+2026-12-25 12:41:54 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/Lid Open Using BATT (Charge:100%)           
+2026-12-25 12:41:54 +0800 WakeTime            	WakeTime: 1.169 sec                                                        	          
+2026-12-25 13:07:34 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 13:19:02 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 13:26:44 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:84%) 195 secs  
+2026-12-25 13:29:59 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to XDCI/HID Activity Using AC (Charge:84%) 175 secs  
+2026-12-25 13:29:59 +0800 WakeTime            	WakeTime: 1.139 sec                                                        	          
+2026-12-25 13:32:54 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:84%) 440 secs  
+2026-12-25 13:40:14 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:84%)           
+2026-12-25 13:40:14 +0800 WakeTime            	WakeTime: 1.166 sec                                                        	          
+2026-12-25 13:43:33 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 13:51:23 +0800 Sleep               	Entering DarkWake state due to 'Software Sleep pid=210':TCPKeepAlive=disabled Using AC (Charge:85%)           
+2026-12-25 13:51:39 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=210':TCPKeepAlive=disabled Using AC (Charge:85%) 247 secs  
+2026-12-25 13:55:46 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to RTC/Alarm Using AC (Charge:85%)           
+2026-12-25 13:55:46 +0800 WakeTime            	WakeTime: 1.121 sec                                                        	          
+2026-12-25 14:30:44 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 14:38:12 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 14:52:29 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 15:06:00 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
+2026-12-25 15:24:33 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:70%) 962 secs  
+2026-12-25 15:40:35 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to XDCI/UserActivity Assertion Using AC (Charge:70%) 949 secs  
+2026-12-25 15:40:35 +0800 WakeTime            	WakeTime: 1.181 sec                                                        	          
+2026-12-25 15:56:24 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:83%) 3216 secs 
+2026-12-25 16:50:00 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:83%) 5412 secs 
+2026-12-25 16:50:00 +0800 WakeTime            	WakeTime: 1.191 sec                                                        	          
+2026-12-25 18:20:12 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:83%) 205 secs  
+2026-12-25 18:23:37 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/UserActivity Assertion Using AC (Charge:83%) 895 secs  
+2026-12-25 18:23:37 +0800 WakeTime            	WakeTime: 1.169 sec                                                        	          
+2026-12-25 18:38:32 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 377 secs  
+2026-12-25 18:44:49 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:82%) 1400 secs 
+2026-12-25 18:44:49 +0800 WakeTime            	WakeTime: 1.182 sec                                                        	          
+2026-12-25 19:08:09 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 4612 secs 
+2026-12-25 20:25:01 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 45 secs   
+2026-12-25 20:25:01 +0800 WakeTime            	WakeTime: 1.249 sec                                                        	          
+2026-12-25 20:25:46 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 2275 secs 
+2026-12-25 21:03:41 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 46 secs   
+2026-12-25 21:03:41 +0800 WakeTime            	WakeTime: 1.153 sec                                                        	          
+2026-12-25 21:04:27 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 1670 secs 
+2026-12-25 21:32:17 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 45 secs   
+2026-12-25 21:32:17 +0800 WakeTime            	WakeTime: 1.152 sec                                                        	          
+2026-12-25 21:33:02 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 1425 secs 
+2026-12-25 21:56:47 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 45 secs   
+2026-12-25 21:56:47 +0800 WakeTime            	WakeTime: 1.191 sec                                                        	          
+2026-12-25 21:57:32 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 429 secs  
+2026-12-25 22:04:41 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 45 secs   
+2026-12-25 22:04:41 +0800 WakeTime            	WakeTime: 1.152 sec                                                        	          
+2026-12-25 22:05:26 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 3615 secs 
+2026-12-25 23:05:41 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 45 secs   
+2026-12-25 23:05:41 +0800 WakeTime            	WakeTime: 1.200 sec                                                        	          
+2026-12-25 23:06:26 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 773 secs  
+2026-12-25 23:19:19 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 46 secs   
+2026-12-25 23:19:19 +0800 WakeTime            	WakeTime: 1.174 sec                                                        	          
+2026-12-25 23:20:05 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:82%) 2796 secs 
+2026-12-26 00:06:41 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:82%) 45 secs   
+2026-12-26 00:06:41 +0800 WakeTime            	WakeTime: 1.199 sec                                                        	          
+2026-12-26 00:07:26 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 3615 secs 
+2026-12-26 01:07:41 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:84%) 46 secs   
+2026-12-26 01:07:41 +0800 WakeTime            	WakeTime: 1.222 sec                                                        	          
+2026-12-26 01:08:27 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 17553 secs
+2026-12-26 06:01:00 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:84%) 45 secs   
+2026-12-26 06:01:00 +0800 WakeTime            	WakeTime: 1.189 sec                                                        	          
+2026-12-26 06:01:45 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 5434 secs 
+2026-12-26 07:32:19 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:84%) 45 secs   
+2026-12-26 07:32:19 +0800 WakeTime            	WakeTime: 1.185 sec                                                        	          
+2026-12-26 07:33:04 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 1206 secs 
+2026-12-26 07:53:10 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:84%) 45 secs   
+2026-12-26 07:53:10 +0800 WakeTime            	WakeTime: 1.149 sec                                                        	          
+2026-12-26 07:53:55 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 35 secs   
+2026-12-26 07:54:30 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:84%) 45 secs   
+2026-12-26 07:54:30 +0800 WakeTime            	WakeTime: 1.157 sec                                                        	          
+2026-12-26 07:55:15 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 256 secs  
+2026-12-26 07:59:31 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:84%) 45 secs   
+2026-12-26 07:59:31 +0800 WakeTime            	WakeTime: 1.146 sec                                                        	          
+2026-12-26 08:00:16 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 104 secs  
+2026-12-26 08:02:00 +0800 DarkWake            	DarkWake from Deep Idle [CDN] : due to RTC/Maintenance Using AC (Charge:84%) 45 secs   
+2026-12-26 08:02:00 +0800 WakeTime            	WakeTime: 1.154 sec                                                        	          
+2026-12-26 08:02:45 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=disabled Using AC (Charge:84%) 2836 secs 
+2026-12-26 08:50:01 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:84%)           
+2026-12-26 08:50:01 +0800 WakeTime            	WakeTime: 1.249 sec                                                        	          
+2026-12-26 08:53:15 +0800 Sleep               	Entering Sleep state due to 'Clamshell Sleep':TCPKeepAlive=disabled Using Batt (Charge:84%) 134 secs  
+2026-12-26 08:55:29 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/UserActivity Assertion Using BATT (Charge:84%)           
+2026-12-26 08:55:29 +0800 WakeTime            	WakeTime: 1.114 sec                                                        	          
+2026-12-26 08:57:22 +0800 ShutdownCause       	SMC shutdown cause: 5: Software initiated shutdown                         	          
