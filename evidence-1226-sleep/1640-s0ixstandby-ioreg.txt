@@ -1,0 +1,84 @@
++-o S0ixStandby  <class S0ixStandby, id 0x1000003e9, registered, matched, active, busy 0 (0 ms), retain 5>
+    {
+      "Last halt C-state percent" = {"CC7 (boot core)"=99,"CC6 (boot core)"=0,"PC8"=0,"PC10"=0,"PC6"=0,"PC9"=0,"PC2"=99}
+      "PME status at wake" = "00:14.0 8086:51ed (PMCSR 0x810b at wake, 0x010b at sleep: D3, PME_En 1)"
+      "C-state meter" = Yes
+      "IOPlatformQuiesceAction" = 32768
+      "IOPlatformSleepAction" = 32768
+      "GPU" = "00:02.0 8086:46a6, no reset (tested on Tiger Lake only; -s0ixgpureset enables it)"
+      "Display power at wake" = "DC_STATE_EN 0x00000008 (DC5/DC6 off, DC9), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00000000, CTL2 0x00000000, SOUTH_CHICKEN1 0x00000981"
+      "IOMatchCategory" = "IODefaultMatchCategory"
+      "EC GPE now" = "enabled"
+      "Residency counter at wake" = 0
+      "DSM AMD mask" = 0
+      "Power button" = "fixed feature (PM1 PWRBTN_EN arms the wake); FADT flags 0x0023c4e5 (LOW_POWER_S0_IDLE yes)"
+      "Power button device" = "\_SB.PWRB: _PRW none, PRW0 none"
+      "Total residency us" = 0
+      "Wi-Fi driver" = "00:14.3 8086:51f0: IOPCIEDeviceWrapper/AirportItlwm"
+      "Lid device" = "\_SB.PC00.LPCB.EC0.LID: _PRW none, PRW0 none"
+      "LPIT source" = "getACPITableData"
+      "IOMatchedAtBoot" = Yes
+      "Residency counter frequency" = 8197
+      "Sleep count" = 8
+      "IOProbeScore" = 1000
+      "HPET comparator fix" = "on: HPET 0xfed00000 CONF 0x2 CNT 0x0; cleared 4 comparator(s) so far (timers 0xf)"
+      "TPM CRB" = "TPM2 table: control area 0xfed40040, start method 7 (CRB); not touched (-s0ixtpmidle)"
+      "Residency counter at start" = 0
+      "IOClass" = "S0ixStandby"
+      "IOPlatformActiveAction" = 32768
+      "Last sleep type" = 7
+      "Last SLP_S0 blockers at halt" = ("SPI/eSPI","HDA_PGD0","HDA_PGD3","CSE","CNVI")
+      "PKG_CST_CONFIG_CONTROL" = "0x74008008: limit C10, CFG lock on, pkg demotion off/undemote on"
+      "GPU registers at sleep" = "D0 cmd=407 pmcsr=0 bar0=40:16000004 HWS_PGA=fedfe000 GFX_MODE=8 EL_STAT_LO=18001 EL_STAT_HI=0 CSB_PTR=3003 HEAD=0 TAIL=0 MI_MODE=200 BCS_HWS=fedec000 BCS_MODE=8 GPR0=0 GDRST=0"
+      "DSM Intel mask" = 127
+      "Display power at sleep" = "DC_STATE_EN 0x00000008 (DC5/DC6 off, DC9), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00000000, CTL2 0x00000000, SOUTH_CHICKEN1 0x00000981"
+      "IONameMatched" = "PNP0D80"
+      "Display DMC at sleep" = "loaded: program 0xc83a0608, ssp base 0x00000000, htp 0x00000000"
+      "SLP_S0 blocker report" = "Alder Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)"
+      "CFBundleIdentifier" = "com.labrouss.S0ixStandby"
+      "Last C-state percent" = {"PC10"=0,"PC8"=0,"PC2"=99,"PC6"=0,"PC9"=0}
+      "EC wakes" = 6
+      "GPU retained count" = 8
+      "S0ixPlatforms" = {"cpu-ba"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Name"="Raptor Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-a6"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Comet Lake-U (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108},"cpu-9a"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Name"="Alder Lake-P/H/U (Tiger Lake PMC map, as Linux intel_pmc_core)","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-8c"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8","PSF9","RES_66","RES_67","RES_68","RES_69","RES_70","TBTLSX"),"Non-blocking IPs"=("ISH"),"Name"="Tiger Lake-LP","Gating bytes"=9,"Gating offset from SLP_S0 counter"=1108},"cpu-66"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Cannon Lake (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108},"cpu-a5"={"IP names"=("PMC","OPI-DMI","SPI/eSPI","XHCI","SPA","SPB","SPC","GBE","SATA","HDA_PGD0","HDA_PGD1","HDA_PGD2","HDA_PGD3","SPD","LPSS","LPC","SMB","ISH","P2SB","NPK_VNN","SDX","SPE","Fuse","SBR8","CSME_FSC","USB3_OTG","EXI","CSE","CSME_KVM","CSME_PMT","CSME_CLINK","CSME_PTIO","CSME_USBR","CSME_SUSRAM","CSME_SMT1","CSME_SMT4","CSME_SMS2","CSME_SMS1","CSME_RTC","CSME_PSF","SBR0","SBR1","SBR2","SBR3","SBR4","SBR5","CSME_PECI","PSF1","PSF2","PSF3","PSF4","CNVI","UFS0","EMMC","SPF","SBR6","SBR7","NPK_AON","HDA_PGD4","HDA_PGD5","HDA_PGD6","PSF6","PSF7","PSF8"),"Non-blocking IPs"=("NPK_VNN","Fuse"),"Name"="Comet Lake-H/S (Cannon Point PMC map, as Linux intel_pmc_core)","Gating bytes"=8,"Gating offset from SLP_S0 counter"=1108}}
+      "DSM function filter" = "0xffffffff"
+      "Display power now" = "DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00005405, CTL2 0x0000fc0f, SOUTH_CHICKEN1 0x00000901"
+      "CFBundleIdentifierKernel" = "com.labrouss.S0ixStandby"
+      "EC GPE at last halt" = "disabled by macOS"
+      "Last residency us" = 0
+      "Last LPM substates" = "S0i2.0 0.000s, S0i3.0 0.000s (LPM_EN 0x1)"
+      "PM1_EN during halt" = "0x0520 at the halt (PWRBTN_EN on, RTC_EN on, SLPBTN_EN off), 0x0520 after"
+      "DSM enabled" = Yes
+      "Residency counter address" = "0xfe00193c"
+      "IOPlatformWakeAction" = 32768
+      "LPIT status" = "ok"
+      "Last wake source" = "GPE 0x4e, GPE 0x6d, GPE 0x6e (EC)"
+      "Last 0xE2 at sleep" = "0x74008008 (limit C10)"
+      "Last DSM entry/exit" = Yes
+      "GPU registers at wake" = "D0 cmd=400 pmcsr=0 bar0=40:16000004 (decode was off, enabled for the read) HWS_PGA=fedfe000 GFX_MODE=8 EL_STAT_LO=18001 EL_STAT_HI=0 CSB_PTR=3003 HEAD=0 TAIL=0 MI_MODE=200 BCS_HWS=fedec000 BCS_MODE=8 GPR0=0 GDRST=0"
+      "Display power 15 s after wake" = "DC_STATE_EN 0x00000000 (DC5/DC6 off), DC3->DC5 0, DC5->DC6 0, DC3CO 0, PWR_WELL_CTL1 0x00005405, CTL2 0x0000fc0f, SOUTH_CHICKEN1 0x00000901"
+      "Last action span ns" = 45125037
+      "AC RTC wake block" = "off (boot-arg -s0ixacnortc)"
+      "Last cycle resumed from hibernation" = No
+      "IOProviderClass" = "IOACPIPlatformDevice"
+      "D3 devices" = ("00:04.0 8086:461d class 118000","00:08.0 8086:464f class 088000","00:0a.0 8086:467d class 118000","00:16.0 8086:51e0 class 078000")
+      "IONameMatch" = ("PNP0D80")
+      "Display DMC at wake action" = "loaded: program 0xc83a0608, ssp base 0x00000000, htp 0x00000000"
+      "Last gating status at halt" = "f8ed7f473c4070dcfd"
+      "Sleep trace" = "off (boot-arg s0ixtrace=0xNN, see docs/SLEEP-TRACE.md)"
+      "EC wake" = "off (boot-arg -s0ixecwake): EC GPE 0x6e (EC0), enable at I/O 0x187d bit 6"
+      "D3 unbound devices" = Yes
+      "Recent log" = ("1784.180 wake #3: C-states over 19337925260812 TSC ticks: PC2=99% PC6=0% PC8=0% PC9=0% PC10=0%","1784.181 IPs still powered at the Deep Idle halt (likely S0ix blockers): HDA_PGD0 HDA_PGD3 CSE CNVI","1784.181 wake #3: GPU retained","1784.181 wake #3: display DC5->DC6 +0 during sleep","1784.182 wake #3: sleep type 7, SLP_S0 residency 0 us (0 ticks)","1845.361 PME status at wake: none of 19 bus-0 functions had PME_Status set at wake","1845.363 4 driverless PCI endpoint(s) put in D3hot","1845.363 wake #4: C-states over 1671620577826 TSC ticks: PC2=99% PC6=0% PC8=0% PC9=0% PC10=0%","1845.363 IPs still powered at the Deep Idle halt (likely S0ix blockers): HDA_PGD0 HDA_PGD3 CSE CNVI","1845.363 wake #4: GPU retained","1845.363 wake #4: display DC5->DC6 +0 during sleep","1845.363 wake #4: sleep type 7, SLP_S0 residency 0 us (0 ticks)","1899.912 PME status at wake: none of 19 bus-0 functions had PME_Status set at wake","1899.914 4 driverless PCI endpoint(s) put in D3hot","1899.914 wake #5: C-states over 6514260975330 TSC ticks: PC2=99% PC6=0% PC8=0% PC9=0% PC10=0%","1899.914 IPs still powered at the Deep Idle halt (likely S0ix blockers): HDA_PGD0 HDA_PGD3 CSE CNVI","1899.914 wake #5: GPU retained","1899.914 wake #5: display DC5->DC6 +0 during sleep","1899.915 wake #5: sleep type 7, SLP_S0 residency 0 us (0 ticks)","2180.430 PME status at wake: 00:14.0 8086:51ed (PMCSR 0x810b at wake, 0x810b at sleep: D3, PME_En 1, already set at sleep)","2180.433 4 driverless PCI endpoint(s) put in D3hot","2180.433 wake #6: C-states over 120851116 TSC ticks: PC2=0% PC6=0% PC8=0% PC9=0% PC10=0%","2180.433 IPs still powered at the Deep Idle halt (likely S0ix blockers): HDA_PGD0 HDA_PGD3 CSE CNVI","2180.433 wake #6: GPU retained","2180.433 wake #6: display DC5->DC6 +0 during sleep","2180.433 wake #6: sleep type 7, SLP_S0 residency 0 us (0 ticks)","2234.117 PME status at wake: 00:14.0 8086:51ed (PMCSR 0x810b at wake, 0x010b at sleep: D3, PME_En 1)","2234.119 4 driverless PCI endpoint(s) put in D3hot","2234.119 wake #7: C-states over 7617385824 TSC ticks: PC2=98% PC6=0% PC8=0% PC9=0% PC10=0%","2234.119 IPs still powered at the Deep Idle halt (likely S0ix blockers): HDA_PGD0 HDA_PGD3 CSE CNVI","2234.119 wake #7: GPU retained","2234.119 wake #7: display DC5->DC6 +0 during sleep","2234.120 wake #7: sleep type 7, SLP_S0 residency 0 us (0 ticks)","2288.679 PME status at wake: 00:14.0 8086:51ed (PMCSR 0x810b at wake, 0x010b at sleep: D3, PME_En 1)","2288.681 4 driverless PCI endpoint(s) put in D3hot","2288.681 wake #8: C-states over 15983154674 TSC ticks: PC2=99% PC6=0% PC8=0% PC9=0% PC10=0%","2288.681 IPs still powered at the Deep Idle halt (likely S0ix blockers): SPI/eSPI HDA_PGD0 HDA_PGD3 CSE CNVI","2288.681 wake #8: GPU retained","2288.681 wake #8: display DC5->DC6 +0 during sleep","2288.682 wake #8: sleep type 7, SLP_S0 residency 0 us (0 ticks)")
+      "Live SLP_S0 blockers" = ("XHCI","HDA_PGD0","HDA_PGD3","LPSS","CSE","CNVI")
+      "SOL PCI PM" = "no Intel serial (AMT SOL) function at 00:16.3"
+      "Last halt TSC ticks" = 15865695482
+      "Battery full state" = "on AC, not charging (3342/4155)"
+      "Display DMC firmware" = "loaded: program 0xc83a0608, ssp base 0x00000000, htp 0x00000000"
+      "Last residency ticks" = 0
+      "GPU state after sleep" = "retained (status page / execlist mode)"
+      "DSM Microsoft mask" = 0
+      "CPU model" = 154
+      "Wake GPEs armed during halt" = "GPE 0x69, GPE 0x6d"
+      "Last TSC ticks" = 15983154674
+    }
+    
+

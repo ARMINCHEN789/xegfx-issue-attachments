@@ -1,0 +1,14 @@
+=== panics ===
+-rw-rw-rw- 1 root _analyticsusers 4930 2026-12-24 03:35 /Library/Logs/DiagnosticReports/Kernel-2026-12-24-033501.panic
+-rw-rw-rw- 1 root _analyticsusers 4930 2026-12-24 02:36 /Library/Logs/DiagnosticReports/Kernel-2026-12-24-023614.panic
+-rw-rw-rw- 1 root _analyticsusers 7893 2026-12-23 09:34 /Library/Logs/DiagnosticReports/Kernel-2026-12-23-093400.panic
+-rw-rw-rw- 1 root _analyticsusers 3889 2026-12-21 19:14 /Library/Logs/DiagnosticReports/Kernel-2026-12-21-191418.panic
+=== ips ===
+-rw-rw---- 1 root _analyticsusers   25826 2026-12-24 03:31 /Library/Logs/DiagnosticReports/WindowServer-2026-12-22-190933.ips
+-rw-rw---- 1 root _analyticsusers   93262 2026-12-24 03:29 /Library/Logs/DiagnosticReports/WindowServer-2026-12-24-032910.ips
+-rw-rw---- 1 root _analyticsusers   52898 2026-12-24 02:31 /Library/Logs/DiagnosticReports/WindowServer-2026-12-24-023141.ips
+-rw-rw---- 1 root _analyticsusers   25862 2026-12-23 13:00 /Library/Logs/DiagnosticReports/WindowServer-2026-12-23-130043.ips
+-rw-rw---- 1 root _analyticsusers   25314 2026-12-23 13:00 /Library/Logs/DiagnosticReports/WindowServer-2026-12-22-191026.ips
+-rw-rw---- 1 root _analyticsusers   62086 2026-12-23 10:21 /Library/Logs/DiagnosticReports/WindowServer-2026-12-23-101851.ips
+-rw-rw---- 1 root _analyticsusers   53165 2026-12-23 10:20 /Library/Logs/DiagnosticReports/WindowServer-2026-12-23-101901.ips
+-rw-rw---- 1 root _analyticsusers   50524 2026-12-23 10:19 /Library/Logs/DiagnosticReports/WindowServer-2026-12-23-101932.ips
