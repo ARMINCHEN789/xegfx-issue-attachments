@@ -1,0 +1,1 @@
+debug.xegfx_pm_info: up | downs 1 ups 1 refused 0 lost 0 wedged 0 last 0 | down 9 ms up 21 ms answered 0 ms | ggtt ranges 146 pages 30702 written back 0 | users 3 in exec 0

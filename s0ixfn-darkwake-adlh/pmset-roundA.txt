@@ -1,0 +1,4 @@
+2026-12-26 09:37:33 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=209':TCPKeepAlive=disabled Using AC (Charge:84%) 441 secs  
+2026-12-26 09:37:34 +0800 Wake Requests       	[*process=mDNSResponder request=Maintenance deltaSecs=7199 wakeAt=2026-12-26 11:37:33 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7242 wakeAt=2026-12-26 11:38:15] [process=powerd request=UserWake deltaSecs=22064 wakeAt=2026-12-26 15:45:18 info="com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer,499"]           
+2026-12-26 09:44:54 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to PWRB/User Using AC (Charge:84%)           
+2026-12-26 09:44:54 +0800 WakeTime            	WakeTime: 1.151 sec                                                        	          

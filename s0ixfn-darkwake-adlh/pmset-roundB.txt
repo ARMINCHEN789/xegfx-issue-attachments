@@ -1,0 +1,9 @@
+2026-12-26 10:08:52 +0800 Notification        	Display is turned off                                                      	          
+2026-12-26 10:09:12 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=3164':TCPKeepAlive=disabled Using AC (Charge:85%) 247 secs  
+2026-12-26 10:09:13 +0800 Wake Requests       	[*process=mDNSResponder request=Maintenance deltaSecs=7199 wakeAt=2026-12-26 12:09:12 info="upkeep wake"] [process=powerd request=CSPNEvaluation deltaSecs=7240 wakeAt=2026-12-26 12:09:52] [process=powerd request=UserWake deltaSecs=20165 wakeAt=2026-12-26 15:45:18 info="com.apple.alarm.user-invisible-com.apple.calaccessd.travelEngine.periodicRefreshTimer,499"]           
+2026-12-26 10:13:18 +0800 Assertions          	PID 243(mDNSResponder) Created MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd0000827f [System: PrevIdle DeclUser BGTask SRPrevSleep kCPU kDisp]          
+2026-12-26 10:13:18 +0800 Notification        	Display is turned on                                                       	          
+2026-12-26 10:13:18 +0800 Assertions          	PID 243(mDNSResponder) Released MaintenanceWake "mDNSResponder:maintenance" 00:00:00  id:0x0xd0000827f [System: PrevIdle DeclUser BGTask kDisp]          
+2026-12-26 10:13:19 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to RTC/Alarm Using AC (Charge:85%)           
+2026-12-26 10:13:19 +0800 WakeTime            	WakeTime: 1.141 sec                                                        	          
+2026-12-26 10:13:19 +0800 Kernel Client Acks  	Delays to Wake notifications: [AppleSDXCSlot driver is slow(msg: SetState to 2)(1003 ms)] [NVRM driver is slow(msg: SetState to 1)(1036 ms)]           
